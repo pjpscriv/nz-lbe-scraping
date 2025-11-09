@@ -1,0 +1,630 @@
+ 
+ 
+Nelson City Council 
+ 
+2025 Triennial Elections 
+ 
+PROGRESS RESULT 
+ 
+The progress result for the Nelson City Council elections held on Saturday 11th October is as follows.  
+ 
+This result is based upon the counting of approximately 85% of the returned voting papers.  The progress 
+result does not include some special votes and voting papers returned today that are still in transit to the 
+processing centre.  The outcome of these elections may change once all voting papers have been counted. 
+ 
+Mayoralty  
+  
+SMITH Nick (Independent) elected 
+ 
+STALLARD Aaron (Independent) excluded 
+WAKELIN John (Lower Rates) excluded 
+OSMASTON Richard (Money Free Party New Zealand) excluded 
+ 
+The final absolute majority of votes (final quota) as determined at the last iteration was 7,767.  There were 21 
+informal votes and 230 blank votes. 
+ 
+ 
+Council - At Large (3 vacancies) 
+  
+STALLARD Aaron (Independent) elected 
+SKINNER Tim  elected 
+SKEGGS Nigel (Independent) elected 
+ 
+BAILLIE Chris (Independent) excluded 
+GUHL Susa (Independent) excluded 
+DICKINSON Anne Michele  excluded 
+MATTHEWS Jeremy  excluded 
+PALMER Keith  excluded 
+TYREE Graeme K (Independent) excluded 
+ 
+The final absolute majority of votes (final quota) as determined at the last iteration was 3,416.82.  There were 280 
+informal votes and 595 blank votes. 
+ 
+ 
+Central Ward (4 vacancies) 
+  
+AUSTIN Lisa (Let's Be Ready for Tomorrow - Today) elected 
+RAINEY Pete (Independent) elected 
+HODGSON James (Independent) elected 
+ANDERSON Matty (Independent) elected 
+ 
+PHILLIPS Steph (Independent) excluded 
+NORTH David  excluded 
+LINDAYA Marie (Weaving a Stronger Nelson for 2025) excluded 
+WARD Mike  excluded 
+BLAKE Lenny  excluded 
+WALK Tilman (Independent) excluded 
+MCDOUGALL Sand (Independent) excluded 
+GALLAND Jackie  excluded 
+HYMAN Anton  excluded 
+ 
+The final absolute majority of votes (final quota) as determined at the last iteration was 1,353.31.  There were 142 
+informal votes and 245 blank votes. 
+ 
+ 
+Stoke-Tāhunanui Ward (4 vacancies) 
+  
+COURTNEY Mel (Independent) elected 
+ROLLO Campbell (Independent) elected 
+KERBY Sarah (Labour) elected 
+BRAND Trudie  elected 
+ 
+PALATCHIE Valmai (Independent) excluded 
+NICHOLLS Mike (Independent) excluded 
+COULSON Guy  excluded 
+ROBINSON Dan (Independent) excluded 
+LACY Paul  excluded 
+ 
+The final absolute majority of votes (final quota) as determined at the last iteration was 1,403.91.  There were 164 
+informal votes and 250 blank votes. 
+ 
+ 
+Whakatu Maori Ward (1 vacancy) 
+  
+As the number of nominations received did not exceed the number of vacancies, Kahu PAKI PAKI is 
+elected unopposed. 
+ 
+ 
+Māori Ward Poll - Nelson CC (1 vacancy) Votes Received 
+ 
+I VOTE TO KEEP THE MĀORI WARD 8,357 
+ 
+I VOTE TO REMOVE THE MĀORI WARD 6,600 
+ 
+INFORMAL  2 
+BLANK VOTING PAPERS  825 
+ 
+The voter return was 40.82%, being 15,784 voting papers, excluding voting papers in transit to the processing 
+centre and special votes. 
+ 
+Warwick Lampp 
+Electoral Officer 
+Nelson City Council 
+11 October 2025 
+ 
+Nelson City Council 
+2025 Triennial Elections 
+ 
+Mayoralty 
+ 
+Result type: Progress 
+Number of vacancies: 1 
+Quota at first iteration: 7,767. 
+ 
+Legend... 
+ 
+ITER The iteration number at which a candidate is elected or rejected 
+VOTES The votes received by the candidate at the point of election or exclusion 
+QUOTA The quota or the absolute majority determined at the iteration 
+NTV The number of non-transferable votes determined at the iteration 
+KEEP The candidate's final keep value determined at the last iteration 
+SURPLUS The number of transferable votes at the iteration 
+ 
+ 
+CANDIDATE STATUS ITER VOTES NTV QUOTA KEEP 
+SMITH Nick elected 1 9,514.000000000 0.000000000 7,767.000000000 1.000000000 
+STALLARD Aaron excluded 1 5,546.000000000 0.000000000 7,767.000000000 0.000000000 
+WAKELIN John excluded 1 264.000000000 0.000000000 7,767.000000000 0.000000000 
+OSMASTON Richard excluded 1 209.000000000 0.000000000 7,767.000000000 0.000000000 
+ 
+ITER CANDIDATE VOTES 
+1 SMITH Nick 9,514.000000000 
+1 STALLARD Aaron 5,546.000000000 
+1 WAKELIN John 264.000000000 
+1 OSMASTON Richard 209.000000000 
+ 
+Calculator commentary from last iteration... 
+ 
+SMITH, elected at iteration 1, reason: Candidate received 9514 votes and absolute majority of votes was 7767  
+OSMASTON, excluded at iteration 1, reason: All available seats were filled 
+WAKELIN, excluded at iteration 1, reason: All available seats were filled  
+STALLARD, excluded at iteration 1, reason: All available seats were filled  
+ 
+ 
+Council - At Large 
+ 
+Result type: Progress 
+Number of vacancies: 3 
+Quota at first iteration: 3,727.250000001 
+ 
+CANDIDATE STATUS ITER VOTES NTV QUOTA KEEP 
+STALLARD Aaron elected 1 4,630.000000000 0.000000000 3,727.250000001 0.612255556 
+SKINNER Tim elected 7 3,901.197465900 981.410628050 3,481.897342988 0.892520149 
+SKEGGS Nigel elected 8 3,587.581915738 1,241.721644426 3,416.819588894 1.000000000 
+BAILLIE Chris excluded 8 2,953.270023567 1,241.721644426 3,416.819588894 0.000000000 
+GUHL Susa excluded 6 1,821.311732250 425.463707500 3,620.884073126 0.000000000 
+DICKINSON Anne Michele excluded 5 1,116.931180108 209.830377064 3,674.792405735 0.000000000 
+MATTHEWS Jeremy excluded 4 778.991043442 130.728153208 3,694.567961699 0.000000000 
+PALMER Keith excluded 3 445.829163679 79.124769488 3,707.468807629 0.000000000 
+TYREE Graeme K excluded 2 269.732829132 51.864254666 3,714.283936334 0.000000000 
+ 
+ITER CANDIDATE VOTES 
+1 STALLARD Aaron 4,630.000000000 
+1 SKINNER Tim 2,993.000000000 
+1 BAILLIE Chris 2,035.000000000 
+1 SKEGGS Nigel 2,019.000000000 
+1 GUHL Susa 1,120.000000000 
+1 DICKINSON Anne Michele 819.000000000 
+1 MATTHEWS Jeremy 702.000000000 
+1 PALMER Keith 386.000000000 
+1 TYREE Graeme K 205.000000000 
+2 STALLARD Aaron 3,727.250003370 
+2 SKINNER Tim 3,151.712418414 
+2 SKEGGS Nigel 2,168.938390369 
+2 BAILLIE Chris 2,112.796381999 
+2 GUHL Susa 1,338.960744323 
+2 DICKINSON Anne Michele 926.238120550 
+2 MATTHEWS Jeremy 732.611608957 
+2 PALMER Keith 428.895248220 
+2 TYREE Graeme K 269.732829132 
+3 STALLARD Aaron 3,760.010544111 
+3 SKINNER Tim 3,169.354221857 
+3 SKEGGS Nigel 2,192.816414141 
+3 BAILLIE Chris 2,133.276000352 
+3 GUHL Susa 1,384.619116444 
+3 DICKINSON Anne Michele 994.929596714 
+3 MATTHEWS Jeremy 749.040173214 
+3 PALMER Keith 445.829163679 
+3 TYREE Graeme K 0.000000000 
+4 STALLARD Aaron 3,767.585650202 
+4 SKINNER Tim 3,242.148471452 
+4 SKEGGS Nigel 2,320.209150886 
+4 BAILLIE Chris 2,170.537158348 
+4 GUHL Susa 1,435.984508206 
+4 DICKINSON Anne Michele 1,062.815864256 
+4 MATTHEWS Jeremy 778.991043442 
+4 PALMER Keith 0.000000000 
+4 TYREE Graeme K 0.000000000 
+5 STALLARD Aaron 3,769.809008760 
+5 SKINNER Tim 3,439.700645878 
+5 SKEGGS Nigel 2,512.795006908 
+5 BAILLIE Chris 2,324.654312114 
+5 GUHL Susa 1,535.279469168 
+5 DICKINSON Anne Michele 1,116.931180108 
+5 MATTHEWS Jeremy 0.000000000 
+5 PALMER Keith 0.000000000 
+5 TYREE Graeme K 0.000000000 
+6 STALLARD Aaron 3,924.315348750 
+6 SKINNER Tim 3,570.356279625 
+6 SKEGGS Nigel 2,714.010322375 
+6 BAILLIE Chris 2,453.542609500 
+6 GUHL Susa 1,821.311732250 
+6 DICKINSON Anne Michele 0.000000000 
+6 MATTHEWS Jeremy 0.000000000 
+6 PALMER Keith 0.000000000 
+6 TYREE Graeme K 0.000000000 
+7 STALLARD Aaron 3,967.623840675 
+7 SKINNER Tim 3,901.197465900 
+7 SKEGGS Nigel 3,289.272471675 
+7 BAILLIE Chris 2,769.495593700 
+7 DICKINSON Anne Michele 0.000000000 
+7 GUHL Susa 0.000000000 
+7 MATTHEWS Jeremy 0.000000000 
+7 PALMER Keith 0.000000000 
+7 TYREE Graeme K 0.000000000 
+8 SKEGGS Nigel 3,587.581915738 
+8 SKINNER Tim 3,579.776815473 
+8 STALLARD Aaron 3,546.649600796 
+8 BAILLIE Chris 2,953.270023567 
+8 DICKINSON Anne Michele 0.000000000 
+8 GUHL Susa 0.000000000 
+8 MATTHEWS Jeremy 0.000000000 
+8 PALMER Keith 0.000000000 
+8 TYREE Graeme K 0.000000000 
+ 
+Calculator commentary from last iteration... 
+ 
+STALLARD, elected at iteration 1, reason: Candidate received 4630.000000000 votes and quota was 
+3727.250000001 
+TYREE, excluded at iteration 2, reason: Candidate received the lowest vote count 269.732829132, less than the 
+second lowest by more than total surplus (12.966067036) 
+PALMER, excluded at iteration 3, reason: Candidate received the lowest vote count 445.829163679, less than the 
+second lowest by more than total surplus (52.541736482) 
+MATTHEWS, excluded at iteration 4, reason: Candidate received the lowest vote count 778.991043442, less than 
+the second lowest by more than total surplus (73.017688503) 
+DICKINSON, excluded at iteration 5, reason: Candidate received the lowest vote count 1116.931180108, less than 
+the second lowest by more than total surplus (95.016603025) 
+GUHL, excluded at iteration 6, reason: Candidate received the lowest vote count 1821.311732250, less than the 
+second lowest by more than total surplus (303.431275624) 
+SKINNER, elected at iteration 7, reason: Candidate received 3901.197465900 votes and quota was 
+3481.897342988 
+SKEGGS, elected at iteration 8, reason: Candidate received 3587.581915738 votes and quota was 
+3416.819588894 
+BAILLIE, excluded at iteration 8, reason: All available seats were filled 
+ 
+ 
+Central Ward 
+ 
+Result type: Progress 
+Number of vacancies: 4 
+Quota at first iteration: 1,430.800000001 
+ 
+CANDIDATE STATUS ITER VOTES NTV QUOTA KEEP 
+AUSTIN Lisa elected 1 1,514.000000000 0.000000000 1,430.800000001 0.753045366 
+RAINEY Pete elected 10 1,442.622115551 139.123850025 1,402.975229996 0.840767890 
+HODGSON James elected 14 1,368.634700596 339.760846529 1,362.847830695 0.995771794 
+ANDERSON Matty elected 15 1,374.943527327 387.451244688 1,353.309751063 1.000000000 
+PHILLIPS Steph excluded 15 1,224.324319773 387.451244688 1,353.309751063 0.000000000 
+NORTH David excluded 13 538.917348746 217.579857486 1,387.284028503 0.000000000 
+LINDAYA Marie excluded 12 490.283920439 154.053996490 1,399.989200703 0.000000000 
+WARD Mike excluded 9 428.220201404 90.660050769 1,412.667989847 0.000000000 
+BLAKE Lenny excluded 7 329.178740825 37.865183200 1,423.226963361 0.000000000 
+WALK Tilman excluded 6 119.997441695 30.345305351 1,424.730938930 0.000000000 
+MCDOUGALL Sand excluded 5 104.570967055 21.393184545 1,426.521363092 0.000000000 
+GALLAND Jackie excluded 4 96.918536312 15.034455048 1,427.793108991 0.000000000 
+HYMAN Anton excluded 2 22.154029044 11.210567856 1,428.557886429 0.000000000 
+ 
+ITER CANDIDATE VOTES 
+1 AUSTIN Lisa 1,514.000000000 
+1 RAINEY Pete 1,207.000000000 
+1 ANDERSON Matty 966.000000000 
+1 HODGSON James 892.000000000 
+1 PHILLIPS Steph 812.000000000 
+1 WARD Mike 400.000000000 
+1 LINDAYA Marie 394.000000000 
+1 NORTH David 375.000000000 
+1 BLAKE Lenny 277.000000000 
+1 WALK Tilman 106.000000000 
+1 MCDOUGALL Sand 96.000000000 
+1 GALLAND Jackie 94.000000000 
+1 HYMAN Anton 21.000000000 
+2 AUSTIN Lisa 1,430.800001304 
+2 RAINEY Pete 1,213.979128028 
+2 ANDERSON Matty 972.484544152 
+2 HODGSON James 909.530250716 
+2 PHILLIPS Steph 819.034081792 
+2 WARD Mike 402.143196796 
+2 LINDAYA Marie 398.780977468 
+2 NORTH David 381.044914040 
+2 BLAKE Lenny 290.573579708 
+2 WALK Tilman 109.187318312 
+2 MCDOUGALL Sand 97.263936572 
+2 GALLAND Jackie 95.813474212 
+2 HYMAN Anton 22.154029044 
+3 AUSTIN Lisa 1,430.445017540 
+3 RAINEY Pete 1,218.336509050 
+3 ANDERSON Matty 973.659292830 
+3 HODGSON James 913.228403255 
+3 PHILLIPS Steph 821.223639680 
+3 WARD Mike 402.200952715 
+3 LINDAYA Marie 398.966252280 
+3 NORTH David 383.320684720 
+3 BLAKE Lenny 294.108671250 
+3 WALK Tilman 109.555385155 
+3 MCDOUGALL Sand 97.410867125 
+3 GALLAND Jackie 96.862344605 
+3 HYMAN Anton 0.000000000 
+4 AUSTIN Lisa 1,427.863604576 
+4 RAINEY Pete 1,218.557870320 
+4 ANDERSON Matty 973.860220752 
+4 HODGSON James 913.778400872 
+4 PHILLIPS Steph 821.441595392 
+4 WARD Mike 402.267361096 
+4 LINDAYA Marie 399.116096832 
+4 NORTH David 383.511395968 
+4 BLAKE Lenny 294.534366000 
+4 WALK Tilman 109.662660232 
+4 MCDOUGALL Sand 97.453436600 
+4 GALLAND Jackie 96.918536312 
+4 HYMAN Anton 0.000000000 
+5 AUSTIN Lisa 1,431.560373200 
+5 RAINEY Pete 1,227.680283380 
+5 ANDERSON Matty 986.923891835 
+5 HODGSON James 928.142524485 
+5 PHILLIPS Steph 828.738467345 
+5 LINDAYA Marie 409.527476675 
+5 WARD Mike 406.269174635 
+5 NORTH David 386.574788045 
+5 BLAKE Lenny 306.953279005 
+5 WALK Tilman 115.665589795 
+5 MCDOUGALL Sand 104.570967055 
+5 GALLAND Jackie 0.000000000 
+5 HYMAN Anton 0.000000000 
+6 AUSTIN Lisa 1,432.152368822 
+6 RAINEY Pete 1,249.302378905 
+6 ANDERSON Matty 1,004.379892360 
+6 HODGSON James 937.294703990 
+6 PHILLIPS Steph 836.179380699 
+6 LINDAYA Marie 419.211409403 
+6 WARD Mike 416.521463223 
+6 NORTH David 396.564389669 
+6 BLAKE Lenny 312.051265883 
+6 WALK Tilman 119.997441695 
+6 GALLAND Jackie 0.000000000 
+6 HYMAN Anton 0.000000000 
+6 MCDOUGALL Sand 0.000000000 
+7 AUSTIN Lisa 1,434.067315200 
+7 RAINEY Pete 1,268.290739500 
+7 ANDERSON Matty 1,011.361665550 
+7 HODGSON James 958.430499650 
+7 PHILLIPS Steph 857.158014650 
+7 LINDAYA Marie 427.299866750 
+7 WARD Mike 422.787221850 
+7 NORTH David 407.560752825 
+7 BLAKE Lenny 329.178740825 
+7 GALLAND Jackie 0.000000000 
+7 HYMAN Anton 0.000000000 
+7 MCDOUGALL Sand 0.000000000 
+7 WALK Tilman 0.000000000 
+8 AUSTIN Lisa 1,488.087568330 
+8 RAINEY Pete 1,276.086411695 
+8 HODGSON James 1,082.461833435 
+8 ANDERSON Matty 1,037.159831640 
+8 PHILLIPS Steph 876.820611145 
+8 NORTH David 448.921910320 
+8 LINDAYA Marie 441.544592850 
+8 WARD Mike 426.230477580 
+8 BLAKE Lenny 0.000000000 
+8 GALLAND Jackie 0.000000000 
+8 HYMAN Anton 0.000000000 
+8 MCDOUGALL Sand 0.000000000 
+8 WALK Tilman 0.000000000 
+9 AUSTIN Lisa 1,415.462648754 
+9 RAINEY Pete 1,282.914782091 
+9 HODGSON James 1,104.303574503 
+9 ANDERSON Matty 1,044.033423032 
+9 PHILLIPS Steph 884.101191501 
+9 NORTH David 456.880805616 
+9 LINDAYA Marie 447.423322330 
+9 WARD Mike 428.220201404 
+9 BLAKE Lenny 0.000000000 
+9 GALLAND Jackie 0.000000000 
+9 HYMAN Anton 0.000000000 
+9 MCDOUGALL Sand 0.000000000 
+9 WALK Tilman 0.000000000 
+10 RAINEY Pete 1,442.622115551 
+10 AUSTIN Lisa 1,442.575033720 
+10 HODGSON James 1,145.949776346 
+10 ANDERSON Matty 1,080.020210166 
+10 PHILLIPS Steph 933.585164167 
+10 NORTH David 487.390880322 
+10 LINDAYA Marie 482.732969703 
+10 BLAKE Lenny 0.000000000 
+10 GALLAND Jackie 0.000000000 
+10 HYMAN Anton 0.000000000 
+10 MCDOUGALL Sand 0.000000000 
+10 WALK Tilman 0.000000000 
+10 WARD Mike 0.000000000 
+11 AUSTIN Lisa 1,407.395213364 
+11 RAINEY Pete 1,406.802897707 
+11 HODGSON James 1,163.223317232 
+11 ANDERSON Matty 1,094.186554762 
+11 PHILLIPS Steph 945.691282521 
+11 NORTH David 495.629571320 
+11 LINDAYA Marie 489.192453232 
+11 BLAKE Lenny 0.000000000 
+11 GALLAND Jackie 0.000000000 
+11 HYMAN Anton 0.000000000 
+11 MCDOUGALL Sand 0.000000000 
+11 WALK Tilman 0.000000000 
+11 WARD Mike 0.000000000 
+12 AUSTIN Lisa 1,401.129925480 
+12 RAINEY Pete 1,401.092900503 
+12 HODGSON James 1,166.185879318 
+12 ANDERSON Matty 1,096.523095178 
+12 PHILLIPS Steph 947.705360156 
+12 NORTH David 497.024922436 
+12 LINDAYA Marie 490.283920439 
+12 BLAKE Lenny 0.000000000 
+12 GALLAND Jackie 0.000000000 
+12 HYMAN Anton 0.000000000 
+12 MCDOUGALL Sand 0.000000000 
+12 WALK Tilman 0.000000000 
+12 WARD Mike 0.000000000 
+13 AUSTIN Lisa 1,467.859481665 
+13 RAINEY Pete 1,459.096047341 
+13 HODGSON James 1,235.412724759 
+13 ANDERSON Matty 1,204.235204746 
+13 PHILLIPS Steph 1,030.899335257 
+13 NORTH David 538.917348746 
+13 BLAKE Lenny 0.000000000 
+13 GALLAND Jackie 0.000000000 
+13 HYMAN Anton 0.000000000 
+13 LINDAYA Marie 0.000000000 
+13 MCDOUGALL Sand 0.000000000 
+13 WALK Tilman 0.000000000 
+13 WARD Mike 0.000000000 
+14 RAINEY Pete 1,490.851194981 
+14 AUSTIN Lisa 1,454.799421197 
+14 HODGSON James 1,368.634700596 
+14 ANDERSON Matty 1,323.776421018 
+14 PHILLIPS Steph 1,176.177415679 
+14 BLAKE Lenny 0.000000000 
+14 GALLAND Jackie 0.000000000 
+14 HYMAN Anton 0.000000000 
+14 LINDAYA Marie 0.000000000 
+14 MCDOUGALL Sand 0.000000000 
+14 NORTH David 0.000000000 
+14 WALK Tilman 0.000000000 
+14 WARD Mike 0.000000000 
+15 HODGSON James 1,416.507773639 
+15 AUSTIN Lisa 1,377.765175477 
+15 ANDERSON Matty 1,374.943527327 
+15 RAINEY Pete 1,373.007959096 
+15 PHILLIPS Steph 1,224.324319773 
+15 BLAKE Lenny 0.000000000 
+15 GALLAND Jackie 0.000000000 
+15 HYMAN Anton 0.000000000 
+15 LINDAYA Marie 0.000000000 
+15 MCDOUGALL Sand 0.000000000 
+15 NORTH David 0.000000000 
+15 WALK Tilman 0.000000000 
+15 WARD Mike 0.000000000 
+ 
+Calculator commentary from last iteration... 
+ 
+AUSTIN, elected at iteration 1, reason: Candidate received 1514.000000000 votes and quota was 
+1430.800000001 
+HYMAN, excluded at iteration 2, reason: Candidate received the lowest vote count 22.154029044, less than the 
+second lowest by more than total surplus (2.242114875) 
+GALLAND, excluded at iteration 4, reason: Candidate received the lowest vote count 96.918536312, less than the 
+second lowest by more than total surplus (0.070495585) 
+MCDOUGALL, excluded at iteration 5, reason: Candidate received the lowest vote count 104.570967055, less than 
+the second lowest by more than total surplus (5.039010108) 
+WALK, excluded at iteration 6, reason: Candidate received the lowest vote count 119.997441695, less than the 
+second lowest by more than total surplus (7.421429892) 
+BLAKE, excluded at iteration 7, reason: Candidate received the lowest vote count 329.178740825, less than the 
+second lowest by more than total surplus (10.840351839) 
+WARD, excluded at iteration 9, reason: Candidate received the lowest vote count 428.220201404, less than the 
+second lowest by more than total surplus (2.794658907) 
+RAINEY, elected at iteration 10, reason: Candidate received 1442.622115551 votes and quota was 
+1402.975229996 
+LINDAYA, excluded at iteration 12, reason: Candidate received the lowest vote count 490.283920439, less than 
+the second lowest by more than total surplus (2.244424577) 
+NORTH, excluded at iteration 13, reason: Candidate received the lowest vote count 538.917348746, less than the 
+second lowest by more than total surplus (152.387472000) 
+HODGSON, elected at iteration 14, reason: Candidate received 1368.634700596 votes and quota was 
+1362.847830695 
+ANDERSON, elected at iteration 15, reason: Candidate received 1374.943527327 votes and quota was 
+1353.309751063 
+PHILLIPS, excluded at iteration 15, reason: All available seats were filled  
+ 
+ 
+Stoke-Tāhunanui Ward 
+ 
+Result type: Progress 
+Number of vacancies: 4 
+Quota at first iteration: 1,491.400000001 
+ 
+CANDIDATE STATUS ITER VOTES NTV QUOTA KEEP 
+COURTNEY Mel elected 1 1,738.000000000 0.000000000 1,491.400000001 0.724401036 
+ROLLO Campbell elected 1 1,712.000000000 0.000000000 1,491.400000001 0.699630131 
+KERBY Sarah elected 7 1,562.831780868 193.757202203 1,452.648559560 0.907076292 
+BRAND Trudie elected 10 1,459.020867730 437.461317417 1,403.907736517 1.000000000 
+PALATCHIE Valmai excluded 10 905.426862304 437.461317417 1,403.907736517 0.000000000 
+NICHOLLS Mike excluded 9 722.549483824 248.044408885 1,441.791118224 0.000000000 
+COULSON Guy excluded 6 464.006352717 135.371532838 1,464.325693433 0.000000000 
+ROBINSON Dan excluded 5 289.937118325 96.768107099 1,472.046378581 0.000000000 
+LACY Paul excluded 4 244.724018807 69.312128109 1,477.537574379 0.000000000 
+ 
+ITER CANDIDATE VOTES 
+1 COURTNEY Mel 1,738.000000000 
+1 ROLLO Campbell 1,712.000000000 
+1 KERBY Sarah 1,224.000000000 
+1 BRAND Trudie 939.000000000 
+1 NICHOLLS Mike 504.000000000 
+1 PALATCHIE Valmai 492.000000000 
+1 COULSON Guy 409.000000000 
+1 ROBINSON Dan 224.000000000 
+1 LACY Paul 215.000000000 
+2 ROLLO Campbell 1,561.236445640 
+2 COURTNEY Mel 1,535.739470254 
+2 KERBY Sarah 1,277.351201646 
+2 BRAND Trudie 1,034.308777842 
+2 NICHOLLS Mike 542.567201070 
+2 PALATCHIE Valmai 541.238622778 
+2 COULSON Guy 425.987614134 
+2 ROBINSON Dan 251.244414958 
+2 LACY Paul 236.783776050 
+3 COURTNEY Mel 1,496.097050157 
+3 ROLLO Campbell 1,495.499055336 
+3 KERBY Sarah 1,293.560916997 
+3 BRAND Trudie 1,063.284009191 
+3 PALATCHIE Valmai 556.185641041 
+3 NICHOLLS Mike 553.227363877 
+3 COULSON Guy 431.283360657 
+3 ROBINSON Dan 259.438082975 
+3 LACY Paul 243.058241077 
+4 ROLLO Campbell 1,482.865090230 
+4 COURTNEY Mel 1,481.439372882 
+4 KERBY Sarah 1,297.660412734 
+4 BRAND Trudie 1,070.719663616 
+4 PALATCHIE Valmai 559.964610983 
+4 NICHOLLS Mike 556.189216030 
+4 COULSON Guy 432.601254950 
+4 ROBINSON Dan 261.524231659 
+4 LACY Paul 244.724018807 
+5 COURTNEY Mel 1,504.997616873 
+5 ROLLO Campbell 1,504.624301909 
+5 KERBY Sarah 1,333.643998575 
+5 BRAND Trudie 1,110.760755362 
+5 PALATCHIE Valmai 586.854850869 
+5 NICHOLLS Mike 584.486999570 
+5 COULSON Guy 444.926251418 
+5 ROBINSON Dan 289.937118325 
+5 LACY Paul 0.000000000 
+6 ROLLO Campbell 1,539.082749932 
+6 COURTNEY Mel 1,509.012535999 
+6 KERBY Sarah 1,360.612139068 
+6 BRAND Trudie 1,149.686895844 
+6 NICHOLLS Mike 652.462807628 
+6 PALATCHIE Valmai 646.764985974 
+6 COULSON Guy 464.006352717 
+6 LACY Paul 0.000000000 
+6 ROBINSON Dan 0.000000000 
+7 KERBY Sarah 1,562.831780868 
+7 ROLLO Campbell 1,513.894152669 
+7 COURTNEY Mel 1,507.934099385 
+7 BRAND Trudie 1,262.240284324 
+7 PALATCHIE Valmai 725.718414066 
+7 NICHOLLS Mike 690.624066485 
+7 COULSON Guy 0.000000000 
+7 LACY Paul 0.000000000 
+7 ROBINSON Dan 0.000000000 
+8 ROLLO Campbell 1,486.915964442 
+8 COURTNEY Mel 1,474.877259231 
+8 KERBY Sarah 1,467.895149079 
+8 BRAND Trudie 1,315.869765386 
+8 PALATCHIE Valmai 766.624466724 
+8 NICHOLLS Mike 712.495383671 
+8 COULSON Guy 0.000000000 
+8 LACY Paul 0.000000000 
+8 ROBINSON Dan 0.000000000 
+9 ROLLO Campbell 1,456.174773189 
+9 KERBY Sarah 1,454.321113982 
+9 COURTNEY Mel 1,454.310966986 
+9 BRAND Trudie 1,339.360789808 
+9 PALATCHIE Valmai 782.238463326 
+9 NICHOLLS Mike 722.549483824 
+9 COULSON Guy 0.000000000 
+9 LACY Paul 0.000000000 
+9 ROBINSON Dan 0.000000000 
+10 ROLLO Campbell 1,582.185165706 
+10 COURTNEY Mel 1,563.704148538 
+10 KERBY Sarah 1,509.201638305 
+10 BRAND Trudie 1,459.020867730 
+10 PALATCHIE Valmai 905.426862304 
+10 COULSON Guy 0.000000000 
+10 LACY Paul 0.000000000 
+10 NICHOLLS Mike 0.000000000 
+10 ROBINSON Dan 0.000000000 
+ 
+Calculator commentary from last iteration... 
+ 
+COURTNEY, elected at iteration 1, reason: Candidate received 1738.000000000 votes and quota was 
+1491.400000001 
+ROLLO, elected at iteration 1, reason: Candidate received 1712.000000000 votes and quota was 1491.400000001  
+LACY, excluded at iteration 4, reason: Candidate received the lowest vote count 244.724018807, less than the 
+second lowest by more than total surplus (9.229314354) 
+ROBINSON, excluded at iteration 5, reason: Candidate received the lowest vote count 289.937118325, less than 
+the second lowest by more than total surplus (65.529161620) 
+COULSON, excluded at iteration 6, reason: Candidate received the lowest vote count 464.006352717, less than 
+the second lowest by more than total surplus (119.443899065) 
+KERBY, elected at iteration 7, reason: Candidate received 1562.831780868 votes and quota was 1452.648559560  
+NICHOLLS, excluded at iteration 9, reason: Candidate received the lowest vote count 722.549483824, less than 
+the second lowest by more than total surplus (39.433499485) 
+BRAND, elected at iteration 10, reason: Candidate received 1459.020867730 votes and quota was 
+1403.907736517 
+PALATCHIE, excluded at iteration 10, reason: All available seats were filled  
+ 
+ 

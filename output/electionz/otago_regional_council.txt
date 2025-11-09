@@ -1,0 +1,396 @@
+ 
+ 
+Otago Regional Council 
+ 
+2025 Triennial Elections 
+ 
+PROGRESS RESULT 
+ 
+The progress result for the Otago Regional Council elections held on Saturday 11th October is as follows.  
+ 
+This result is based upon the counting of approximately 85% of the returned voting papers.  The progress 
+result does not include some special votes and voting papers returned today that are still in transit to the 
+processing centre.  The outcome of these elections may change once all voting papers have been counted. 
+ 
+Dunstan Regional Constituency (4 vacancies) 
+  
+LAWS Michael (Vision Otago) elected 
+KELLIHER Gary (Vision Otago) elected 
+HOLLYER Matt  elected 
+GILLESPIE Neil  elected 
+ 
+FARRELL Ben  excluded 
+PONT Amie (Independent) excluded 
+RHODES Nicky (Vision Otago) excluded 
+ 
+The final absolute majority of votes (final quota) as determined at the last iteration was 3,236.5.  There were 629 
+informal votes and 1,032 blank votes. 
+ 
+ 
+Moeraki Regional Constituency (1 vacancy) 
+  
+MALCOLM Kevin  elected 
+ 
+LEON DE LA BARRA Sophia  excluded 
+ 
+The final absolute majority of votes (final quota) as determined at the last iteration was 3,305.  There were 5 
+informal votes and 613 blank votes. 
+ 
+ 
+Molyneux Regional Constituency (2 vacancies) 
+  
+BYARS Robbie (ACT Local: Real Change. Lower Rates.) elected 
+WILSON Kate  elected 
+ 
+MCCALL Lloyd  excluded 
+HOPE (NEE KNOWLER) Carmen Felicity (Vision Otago) excluded 
+ 
+The final absolute majority of votes (final quota) as determined at the last iteration was 3,226.33.  There were 189 
+informal votes and 1,567 blank votes. 
+ 
+ 
+Dunedin Regional Constituency (5 vacancies) 
+  
+CALVERT Hilary (Vision Otago) elected 
+NOONE Andrew (Independent) elected 
+ROBERTSON Gretchen  elected 
+GARDNER Chanel  elected 
+SOMERVILLE Alan (Green Party) elected 
+ 
+WEIR Elliot  excluded 
+MEPHAM Tim (Independent) excluded 
+GLASSEY Phil (Independent) excluded 
+COCKLE James (The Radical Action Faction) excluded 
+KING Alex  excluded 
+ 
+The final absolute majority of votes (final quota) as determined at the last iteration was 3,439.66.  There were 289 
+informal votes and 3,431 blank votes. 
+ 
+Anthony Morton 
+Electoral Officer 
+Otago Regional Council 
+11 October 2025 
+ 
+Otago Regional Council 
+2025 Triennial Elections 
+ 
+Dunstan Regional Constituency 
+ 
+Result type: Progress 
+Number of vacancies: 4 
+Quota at first iteration: 3,450.000000001 
+ 
+Legend... 
+ 
+ITER The iteration number at which a candidate is elected or rejected 
+VOTES The votes received by the candidate at the point of election or exclusion 
+QUOTA The quota or the absolute majority determined at the iteration 
+NTV The number of non-transferable votes determined at the iteration 
+KEEP The candidate's final keep value determined at the last iteration 
+SURPLUS The number of transferable votes at the iteration 
+ 
+ 
+CANDIDATE STATUS ITER VOTES NTV QUOTA KEEP 
+LAWS Michael elected 1 5,091.000000000 0.000000000 3,450.000000001 0.556691120 
+KELLIHER Gary elected 2 3,965.922803129 179.217442124 3,414.156511576 0.703021556 
+HOLLYER Matt elected 5 3,338.608865970 892.907823663 3,271.418435268 0.979874723 
+GILLESPIE Neil elected 6 3,382.914747234 1,067.492293463 3,236.501541308 1.000000000 
+FARRELL Ben excluded 6 2,714.756658875 1,067.492293463 3,236.501541308 0.000000000 
+PONT Amie excluded 4 1,579.561813184 419.582185835 3,366.083562834 0.000000000 
+RHODES Nicky excluded 3 921.502355320 229.414383904 3,404.117123220 0.000000000 
+ 
+ITER CANDIDATE VOTES 
+1 LAWS Michael 5,091.000000000 
+1 KELLIHER Gary 3,192.000000000 
+1 HOLLYER Matt 2,721.000000000 
+1 GILLESPIE Neil 2,398.000000000 
+1 FARRELL Ben 2,004.000000000 
+1 PONT Amie 1,262.000000000 
+1 RHODES Nicky 582.000000000 
+2 KELLIHER Gary 3,965.922803129 
+2 LAWS Michael 3,450.000003861 
+2 HOLLYER Matt 2,808.030052830 
+2 GILLESPIE Neil 2,593.656452103 
+2 FARRELL Ben 2,109.725397512 
+2 PONT Amie 1,344.839716953 
+2 RHODES Nicky 798.608131488 
+3 LAWS Michael 3,571.557091495 
+3 KELLIHER Gary 3,428.709044803 
+3 HOLLYER Matt 2,840.658965896 
+3 GILLESPIE Neil 2,716.854272913 
+3 FARRELL Ben 2,150.541752658 
+3 PONT Amie 1,390.762133011 
+3 RHODES Nicky 921.502355320 
+4 KELLIHER Gary 3,709.180782642 
+4 LAWS Michael 3,519.535317189 
+4 HOLLYER Matt 2,937.795329254 
+4 GILLESPIE Neil 2,825.120474601 
+4 FARRELL Ben 2,259.224097295 
+4 PONT Amie 1,579.561813184 
+4 RHODES Nicky 0.000000000 
+5 KELLIHER Gary 3,609.336544220 
+5 LAWS Michael 3,592.432331294 
+5 HOLLYER Matt 3,338.608865970 
+5 GILLESPIE Neil 3,210.478712258 
+5 FARRELL Ben 2,606.235722595 
+5 PONT Amie 0.000000000 
+5 RHODES Nicky 0.000000000 
+6 KELLIHER Gary 3,394.470895078 
+6 GILLESPIE Neil 3,382.914747234 
+6 LAWS Michael 3,355.892084980 
+6 HOLLYER Matt 3,334.473320370 
+6 FARRELL Ben 2,714.756658875 
+6 PONT Amie 0.000000000 
+6 RHODES Nicky 0.000000000 
+ 
+Calculator commentary from last iteration... 
+ 
+LAWS, elected at iteration 1, reason: Candidate received 5091.000000000 votes and quota was 3450.000000001  
+KELLIHER, elected at iteration 2, reason: Candidate received 3965.922803129 votes and quota was 
+3414.156511576 
+RHODES, excluded at iteration 3, reason: Candidate received the lowest vote count 921.502355320, less than the 
+second lowest by more than total surplus (192.031889858) 
+PONT, excluded at iteration 4, reason: Candidate received the lowest vote count 1579.561813184, less than the 
+second lowest by more than total surplus (496.548974163) 
+HOLLYER, elected at iteration 5, reason: Candidate received 3338.608865970 votes and quota was 
+3271.418435268 
+GILLESPIE, elected at iteration 6, reason: Candidate received 3382.914747234 votes and quota was 
+3236.501541308 
+FARRELL, excluded at iteration 6, reason: All available seats were filled  
+ 
+ 
+Moeraki Regional Constituency 
+ 
+Result type: Progress 
+Number of vacancies: 1 
+Quota at first iteration: 3,305. 
+ 
+CANDIDATE STATUS ITER VOTES NTV QUOTA KEEP 
+MALCOLM Kevin elected 1 4,340.000000000 0.000000000 3,305.000000000 1.000000000 
+LEON DE LA BARRA Sophia excluded 1 2,269.000000000 0.000000000 3,305.000000000 0.000000000 
+ 
+ITER CANDIDATE VOTES 
+1 MALCOLM Kevin 4,340.000000000 
+1 LEON DE LA BARRA Sophia 2,269.000000000 
+ 
+Calculator commentary from last iteration... 
+ 
+MALCOLM, elected at iteration 1, reason: Candidate received 4340 votes and absolute majority of votes was 3305  
+LEON DE LA BARRA, excluded at iteration 1, reason: All available seats were filled  
+ 
+ 
+Molyneux Regional Constituency 
+ 
+Result type: Progress 
+Number of vacancies: 2 
+Quota at first iteration: 3,333.333333334 
+ 
+CANDIDATE STATUS ITER VOTES NTV QUOTA KEEP 
+BYARS Robbie elected 2 3,587.000000000 321.000000000 3,226.333333334 1.000000000 
+WILSON Kate elected 2 3,530.000000000 321.000000000 3,226.333333334 1.000000000 
+MCCALL Lloyd excluded 2 2,562.000000000 321.000000000 3,226.333333334 0.000000000 
+HOPE (nee Knowler) Carmen Felicity excluded 1 1,776.000000000 0.000000000 3,333.333333334 0.000000000 
+ 
+ITER CANDIDATE VOTES 
+1 BYARS Robbie 3,060.000000000 
+1 WILSON Kate 2,970.000000000 
+1 MCCALL Lloyd 2,194.000000000 
+1 HOPE (nee Knowler) Carmen Felicity 1,776.000000000 
+2 BYARS Robbie 3,587.000000000 
+2 WILSON Kate 3,530.000000000 
+2 MCCALL Lloyd 2,562.000000000 
+2 HOPE (nee Knowler) Carmen Felicity 0.000000000 
+ 
+Calculator commentary from last iteration... 
+ 
+HOPE (nee Knowler), excluded at iteration 1, reason: Candidate received the lowest vote count 1776.000000000, 
+less than the second lowest by more than total surplus (0.000000000) 
+BYARS, elected at iteration 2, reason: Candidate received 3587.000000000 votes and quota was 3226.333333334  
+WILSON, elected at iteration 2, reason: Candidate received 3530.000000000 votes and quota was 
+3226.333333334 
+MCCALL, excluded at iteration 2, reason: All available seats were filled  
+ 
+ 
+Dunedin Regional Constituency 
+ 
+Result type: Progress 
+Number of vacancies: 5 
+Quota at first iteration: 3,864.000000001 
+ 
+CANDIDATE STATUS ITER VOTES NTV QUOTA KEEP 
+CALVERT Hilary elected 1 5,501.000000000 0.000000000 3,864.000000001 0.509215486 
+NOONE Andrew elected 1 3,954.000000000 0.000000000 3,864.000000001 0.578331056 
+ROBERTSON Gretchen elected 7 3,951.400756432 1,029.493205760 3,692.417799041 0.681585644 
+GARDNER Chanel elected 9 3,731.107016040 1,876.757662690 3,551.207056219 0.856329794 
+SOMERVILLE Alan elected 14 3,440.588731305 2,546.059829773 3,439.656695038 1.000000000 
+WEIR Elliot excluded 14 3,327.699441461 2,546.059829773 3,439.656695038 0.000000000 
+MEPHAM Tim excluded 7 1,869.133719420 1,029.493205760 3,692.417799041 0.000000000 
+GLASSEY Phil excluded 6 1,448.321841018 780.342498937 3,733.942916844 0.000000000 
+COCKLE James excluded 5 861.372431507 643.185623636 3,756.802396061 0.000000000 
+KING Alex excluded 4 752.482876852 535.007867324 3,774.832022113 0.000000000 
+ 
+ITER CANDIDATE VOTES 
+1 CALVERT Hilary 5,501.000000000 
+1 NOONE Andrew 3,954.000000000 
+1 ROBERTSON Gretchen 3,138.000000000 
+1 GARDNER Chanel 2,356.000000000 
+1 WEIR Elliot 2,263.000000000 
+1 SOMERVILLE Alan 2,172.000000000 
+1 MEPHAM Tim 1,346.000000000 
+1 GLASSEY Phil 996.000000000 
+1 COCKLE James 757.000000000 
+1 KING Alex 701.000000000 
+2 NOONE Andrew 4,293.233733672 
+2 CALVERT Hilary 3,879.540597823 
+2 ROBERTSON Gretchen 3,358.278612446 
+2 GARDNER Chanel 2,623.786815706 
+2 WEIR Elliot 2,310.316099540 
+2 SOMERVILLE Alan 2,228.600854721 
+2 MEPHAM Tim 1,459.676827558 
+2 GLASSEY Phil 1,127.948899343 
+2 COCKLE James 797.967274690 
+2 KING Alex 736.618625399 
+3 CALVERT Hilary 3,877.390206330 
+3 NOONE Andrew 3,820.444756890 
+3 ROBERTSON Gretchen 3,466.859852315 
+3 GARDNER Chanel 2,690.255815201 
+3 WEIR Elliot 2,332.964432979 
+3 SOMERVILLE Alan 2,256.354545822 
+3 MEPHAM Tim 1,520.545469503 
+3 GLASSEY Phil 1,162.508383633 
+3 COCKLE James 803.764349969 
+3 KING Alex 749.500783800 
+4 NOONE Andrew 3,801.936460548 
+4 CALVERT Hilary 3,786.061996429 
+4 ROBERTSON Gretchen 3,488.009695943 
+4 GARDNER Chanel 2,710.440091049 
+4 WEIR Elliot 2,337.406125087 
+4 SOMERVILLE Alan 2,261.722438819 
+4 MEPHAM Tim 1,531.869482820 
+4 GLASSEY Phil 1,172.613733640 
+4 COCKLE James 806.449231489 
+4 KING Alex 752.482876852 
+5 NOONE Andrew 3,821.495424346 
+5 CALVERT Hilary 3,821.229452526 
+5 ROBERTSON Gretchen 3,598.628592224 
+5 GARDNER Chanel 2,777.837226973 
+5 WEIR Elliot 2,432.809762320 
+5 SOMERVILLE Alan 2,361.553704158 
+5 MEPHAM Tim 1,584.404940224 
+5 GLASSEY Phil 1,281.482842086 
+5 COCKLE James 861.372431507 
+5 KING Alex 0.000000000 
+6 CALVERT Hilary 3,814.621858209 
+6 NOONE Andrew 3,801.417577395 
+6 ROBERTSON Gretchen 3,691.904204960 
+6 GARDNER Chanel 2,877.473184479 
+6 WEIR Elliot 2,579.328011610 
+6 SOMERVILLE Alan 2,557.336329545 
+6 MEPHAM Tim 1,633.254493847 
+6 GLASSEY Phil 1,448.321841018 
+6 COCKLE James 0.000000000 
+6 KING Alex 0.000000000 
+7 ROBERTSON Gretchen 3,951.400756432 
+7 NOONE Andrew 3,896.692396206 
+7 CALVERT Hilary 3,844.798653490 
+7 GARDNER Chanel 3,131.988234154 
+7 WEIR Elliot 2,736.944863306 
+7 SOMERVILLE Alan 2,723.548171232 
+7 MEPHAM Tim 1,869.133719420 
+7 COCKLE James 0.000000000 
+7 GLASSEY Phil 0.000000000 
+7 KING Alex 0.000000000 
+8 ROBERTSON Gretchen 4,192.890415951 
+8 NOONE Andrew 4,161.990277244 
+8 CALVERT Hilary 3,879.029802620 
+8 GARDNER Chanel 3,464.035762068 
+8 SOMERVILLE Alan 3,019.510601272 
+8 WEIR Elliot 2,953.446330277 
+8 COCKLE James 0.000000000 
+8 GLASSEY Phil 0.000000000 
+8 KING Alex 0.000000000 
+8 MEPHAM Tim 0.000000000 
+9 ROBERTSON Gretchen 3,774.164616211 
+9 NOONE Andrew 3,767.801760425 
+9 CALVERT Hilary 3,734.085802020 
+9 GARDNER Chanel 3,731.107016040 
+9 SOMERVILLE Alan 3,197.480029207 
+9 WEIR Elliot 3,102.603113407 
+9 COCKLE James 0.000000000 
+9 GLASSEY Phil 0.000000000 
+9 KING Alex 0.000000000 
+9 MEPHAM Tim 0.000000000 
+10 GARDNER Chanel 3,669.959412841 
+10 ROBERTSON Gretchen 3,663.415912250 
+10 NOONE Andrew 3,649.520671999 
+10 CALVERT Hilary 3,613.860484125 
+10 SOMERVILLE Alan 3,286.887972323 
+10 WEIR Elliot 3,183.755606803 
+10 COCKLE James 0.000000000 
+10 GLASSEY Phil 0.000000000 
+10 KING Alex 0.000000000 
+10 MEPHAM Tim 0.000000000 
+11 ROBERTSON Gretchen 3,587.586386929 
+11 GARDNER Chanel 3,583.495990574 
+11 NOONE Andrew 3,576.880480944 
+11 CALVERT Hilary 3,555.015829740 
+11 SOMERVILLE Alan 3,349.480348961 
+11 WEIR Elliot 3,241.928640896 
+11 COCKLE James 0.000000000 
+11 GLASSEY Phil 0.000000000 
+11 KING Alex 0.000000000 
+11 MEPHAM Tim 0.000000000 
+12 ROBERTSON Gretchen 3,532.032199270 
+12 GARDNER Chanel 3,531.311314500 
+12 NOONE Andrew 3,525.722883413 
+12 CALVERT Hilary 3,511.180605050 
+12 SOMERVILLE Alan 3,392.420850946 
+12 WEIR Elliot 3,282.131617484 
+12 COCKLE James 0.000000000 
+12 GLASSEY Phil 0.000000000 
+12 KING Alex 0.000000000 
+12 MEPHAM Tim 0.000000000 
+13 ROBERTSON Gretchen 3,495.350667348 
+13 GARDNER Chanel 3,494.542419331 
+13 NOONE Andrew 3,491.019635911 
+13 CALVERT Hilary 3,481.519887201 
+13 SOMERVILLE Alan 3,421.263451240 
+13 WEIR Elliot 3,309.369864108 
+13 COCKLE James 0.000000000 
+13 GLASSEY Phil 0.000000000 
+13 KING Alex 0.000000000 
+13 MEPHAM Tim 0.000000000 
+14 ROBERTSON Gretchen 3,470.490942913 
+14 GARDNER Chanel 3,470.052221810 
+14 NOONE Andrew 3,467.682653895 
+14 CALVERT Hilary 3,461.426178843 
+14 SOMERVILLE Alan 3,440.588731305 
+14 WEIR Elliot 3,327.699441461 
+14 COCKLE James 0.000000000 
+14 GLASSEY Phil 0.000000000 
+14 KING Alex 0.000000000 
+14 MEPHAM Tim 0.000000000 
+ 
+Calculator commentary from last iteration... 
+ 
+CALVERT, elected at iteration 1, reason: Candidate received 5501.000000000 votes and quota was 
+3864.000000001 
+NOONE, elected at iteration 1, reason: Candidate received 3954.000000000 votes and quota was 
+3864.000000001 
+KING, excluded at iteration 4, reason: Candidate received the lowest vote count 752.482876852, less than the 
+second lowest by more than total surplus (38.334412751) 
+COCKLE, excluded at iteration 5, reason: Candidate received the lowest vote count 861.372431507, less than the 
+second lowest by more than total surplus (129.120084750) 
+GLASSEY, excluded at iteration 6, reason: Candidate received the lowest vote count 1448.321841018, less than 
+the second lowest by more than total surplus (148.153601916) 
+ROBERTSON, elected at iteration 7, reason: Candidate received 3951.400756432 votes and quota was 
+3692.417799041 
+MEPHAM, excluded at iteration 7, reason: Candidate received the lowest vote count 1869.133719420, less than 
+the second lowest by more than total surplus (615.638409005) 
+GARDNER, elected at iteration 9, reason: Candidate received 3731.107016040 votes and quota was 
+3551.207056219 
+SOMERVILLE, elected at iteration 14, reason: Candidate received 3440.588731305 votes and quota was 
+3439.656695038 
+WEIR, excluded at iteration 14, reason: All available seats were filled  
+ 
+ 

@@ -1,0 +1,712 @@
+ 
+ 
+Porirua City Council 
+ 
+2025 Triennial Elections 
+ 
+PROGRESS RESULT 
+ 
+The progress result for the Porirua City Council elections held on Saturday 11th October is as follows.  
+ 
+This result is based upon the counting of approximately 85% of the returned voting papers.  The progress 
+result does not include some special votes and voting papers returned today that are still in transit to the 
+processing centre.  The outcome of these elections may change once all voting papers have been counted. 
+ 
+Mayoralty  
+  
+BAKER Anita (Independent) elected 
+ 
+FILO Kathleen (Independent) excluded 
+WILSON-POKOATI Ura (Independent) excluded 
+ 
+The final absolute majority of votes (final quota) as determined at the last iteration was 6,624.  There were 33 
+informal votes and 202 blank votes. 
+ 
+ 
+Pāuatahanui General Ward (4 vacancies) 
+  
+TRLIN Josh (Labour) elected 
+WADDLE Nathan (Independent) elected 
+LAWLER Moira  elected 
+LEGGETT Ross (Independent) elected 
+ 
+HOULIHAN Phill (ACT Local: Real Change. Lower Rates.) excluded 
+CHING Brent  excluded 
+TIWARI Aditi (Green Party) excluded 
+NATION Paul  excluded 
+ 
+The final absolute majority of votes (final quota) as determined at the last iteration was 1,187.91.  There were 15 
+informal votes and 50 blank votes. 
+ 
+ 
+Onepoto General Ward (5 vacancies) 
+  
+FILO Kathleen (Independent) elected 
+HAYWARD Geoff (Labour) elected 
+DUNCAN Mike  elected 
+FORD Izzy  elected 
+FERMANIS Hemi (Real Talk, Real Change) elected 
+ 
+GALO Moze  excluded 
+ELLIS Chris  excluded 
+PAINTING Zac (Green Party) excluded 
+WILSON-POKOATI Ura (Independent) excluded 
+ZHANG Yan (MyRates MyLocal Thriving Communities) excluded 
+FINAU Jaistone  excluded 
+SAMUEL Siobhan  excluded 
+ALBERT Miriam (Independent) excluded 
+DOMINGOS Angel  excluded 
+HILLING Sharon  excluded 
+ 
+The final absolute majority of votes (final quota) as determined at the last iteration was 837.07.  There were 57 
+informal votes and 74 blank votes. 
+ 
+ 
+Parirua Māori Ward (1 vacancy) 
+  
+WIHAPI Kylie  elected 
+ 
+TE HUIA Jess (Independent) excluded 
+ALBERT Raniera (Daniel) (Independent) excluded 
+RIMENE Rawinia (Independent) excluded 
+ 
+The final absolute majority of votes (final quota) as determined at the last iteration was 761.  There were 13 
+informal votes and 19 blank votes. 
+ 
+ 
+Māori Ward Poll - Porirua CC (1 vacancy) Votes Received 
+ 
+I VOTE TO KEEP THE MĀORI WARD 8,897 
+ 
+I VOTE TO REMOVE THE MĀORI WARD 4,150 
+ 
+INFORMAL  1 
+BLANK VOTING PAPERS  431 
+ 
+ 
+Amalgamation Poll - Porirua CC (1 vacancy) Votes Received 
+ 
+YES  7,404 
+ 
+NO  5,622 
+ 
+INFORMAL  1 
+BLANK VOTING PAPERS  454 
+ 
+ 
+The voter return was 31.33%, being 13,482 voting papers, excluding voting papers in transit to the processing 
+centre and special votes. 
+ 
+Warwick Lampp 
+Electoral Officer 
+Porirua City Council 
+11 October 2025 
+
+ 
+Porirua City Council 
+2025 Triennial Elections 
+ 
+Mayoralty 
+ 
+Result type: Progress 
+Number of vacancies: 1 
+Quota at first iteration: 6,624. 
+ 
+Legend... 
+ 
+ITER The iteration number at which a candidate is elected or rejected 
+VOTES The votes received by the candidate at the point of election or exclusion 
+QUOTA The quota or the absolute majority determined at the iteration 
+NTV The number of non-transferable votes determined at the iteration 
+KEEP The candidate's final keep value determined at the last iteration 
+SURPLUS The number of transferable votes at the iteration 
+ 
+ 
+CANDIDATE STATUS ITER VOTES NTV QUOTA KEEP 
+BAKER Anita elected 1 6,741.000000000 0.000000000 6,624.000000000 1.000000000 
+FILO Kathleen excluded 1 5,367.000000000 0.000000000 6,624.000000000 0.000000000 
+WILSON-POKOATI Ura excluded 1 1,139.000000000 0.000000000 6,624.000000000 0.000000000 
+ 
+ITER CANDIDATE VOTES 
+1 BAKER Anita 6,741.000000000 
+1 FILO Kathleen 5,367.000000000 
+1 WILSON-POKOATI Ura 1,139.000000000 
+ 
+Calculator commentary from last iteration... 
+ 
+BAKER, elected at iteration 1, reason: Candidate received 6741 votes and absolute majority of votes was 6624  
+WILSON-POKOATI, excluded at iteration 1, reason: All available seats were filled  
+FILO, excluded at iteration 1, reason: All available seats were filled 
+ 
+ 
+Pāuatahanui General Ward 
+ 
+Result type: Progress 
+Number of vacancies: 4 
+Quota at first iteration: 1,221.000000001 
+ 
+CANDIDATE STATUS ITER VOTES NTV QUOTA KEEP 
+TRLIN Josh elected 3 1,380.000000000 67.000000000 1,207.600000001 0.872030750 
+WADDLE Nathan elected 5 1,320.419884500 165.465880750 1,187.906823851 1.000000000 
+LAWLER Moira elected 5 1,228.136348250 165.465880750 1,187.906823851 1.000000000 
+LEGGETT Ross elected 5 1,225.134836500 165.465880750 1,187.906823851 1.000000000 
+HOULIHAN Phill excluded 5 903.142524000 165.465880750 1,187.906823851 0.000000000 
+CHING Brent excluded 4 650.493913024 87.987826048 1,203.402434791 0.000000000 
+TIWARI Aditi excluded 2 458.000000000 42.000000000 1,212.600000001 0.000000000 
+NATION Paul excluded 1 424.000000000 0.000000000 1,221.000000001 0.000000000 
+ 
+ITER CANDIDATE VOTES 
+1 TRLIN Josh 1,152.000000000 
+1 WADDLE Nathan 1,030.000000000 
+1 LEGGETT Ross 984.000000000 
+1 LAWLER Moira 905.000000000 
+1 HOULIHAN Phill 662.000000000 
+1 CHING Brent 508.000000000 
+1 TIWARI Aditi 440.000000000 
+1 NATION Paul 424.000000000 
+2 TRLIN Josh 1,173.000000000 
+2 WADDLE Nathan 1,106.000000000 
+2 LEGGETT Ross 1,054.000000000 
+2 LAWLER Moira 946.000000000 
+2 HOULIHAN Phill 725.000000000 
+2 CHING Brent 601.000000000 
+2 TIWARI Aditi 458.000000000 
+2 NATION Paul 0.000000000 
+3 TRLIN Josh 1,380.000000000 
+3 WADDLE Nathan 1,148.000000000 
+3 LEGGETT Ross 1,083.000000000 
+3 LAWLER Moira 1,056.000000000 
+3 HOULIHAN Phill 731.000000000 
+3 CHING Brent 640.000000000 
+3 NATION Paul 0.000000000 
+3 TIWARI Aditi 0.000000000 
+4 TRLIN Josh 1,207.600000320 
+4 WADDLE Nathan 1,193.348695568 
+4 LEGGETT Ross 1,115.980869504 
+4 LAWLER Moira 1,113.841449168 
+4 HOULIHAN Phill 735.747246368 
+4 CHING Brent 650.493913024 
+4 NATION Paul 0.000000000 
+4 TIWARI Aditi 0.000000000 
+5 WADDLE Nathan 1,320.419884500 
+5 TRLIN Josh 1,262.700526000 
+5 LAWLER Moira 1,228.136348250 
+5 LEGGETT Ross 1,225.134836500 
+5 HOULIHAN Phill 903.142524000 
+5 CHING Brent 0.000000000 
+5 NATION Paul 0.000000000 
+5 TIWARI Aditi 0.000000000 
+ 
+Calculator commentary from last iteration... 
+ 
+NATION, excluded at iteration 1, reason: Candidate received the lowest vote count 424.000000000, less than the 
+second lowest by more than total surplus (0.000000000) 
+TIWARI, excluded at iteration 2, reason: Candidate received the lowest vote count 458.000000000, less than the 
+second lowest by more than total surplus (0.000000000) 
+TRLIN, elected at iteration 3, reason: Candidate received 1380.000000000 votes and quota was 1207.600000001  
+CHING, excluded at iteration 4, reason: Candidate received the lowest vote count 650.493913024, less than the 
+second lowest by more than total surplus (4.197565529) 
+WADDLE, elected at iteration 5, reason: Candidate received 1320.419884500 votes and quota was 
+1187.906823851 
+LAWLER, elected at iteration 5, reason: Candidate received 1228.136348250 votes and quota was 
+1187.906823851 
+LEGGETT, elected at iteration 5, reason: Candidate received 1225.134836500 votes and quota was 
+1187.906823851 
+HOULIHAN, excluded at iteration 5, reason: All available seats were filled  
+ 
+ 
+Onepoto General Ward 
+ 
+Result type: Progress 
+Number of vacancies: 5 
+Quota at first iteration: 927.500000001 
+ 
+CANDIDATE STATUS ITER VOTES NTV QUOTA KEEP 
+FILO Kathleen elected 1 1,234.000000000 0.000000000 927.500000001 0.455163798 
+HAYWARD Geoff elected 1 1,002.000000000 0.000000000 927.500000001 0.558844959 
+DUNCAN Mike elected 12 914.422975279 129.463815631 905.922697395 0.682259341 
+FORD Izzy elected 15 900.495314400 165.802947816 899.866175365 0.699706520 
+FERMANIS Hemi elected 27 852.506219482 542.576210413 837.070631598 1.000000000 
+GALO Moze excluded 27 707.259924176 542.576210413 837.070631598 0.000000000 
+ELLIS Chris excluded 24 453.699664851 310.870375587 875.688270736 0.000000000 
+PAINTING Zac excluded 21 369.983333014 202.987981331 893.668669779 0.000000000 
+WILSON-POKOATI Ura excluded 14 317.941434409 132.222671991 905.462888002 0.000000000 
+ZHANG Yan excluded 10 267.190599516 76.379807710 914.770032049 0.000000000 
+FINAU Jaistone excluded 8 240.772573684 52.585048563 918.735825240 0.000000000 
+SAMUEL Siobhan excluded 6 172.646919374 39.901528678 920.849745221 0.000000000 
+ALBERT Miriam excluded 5 87.809050396 37.531109799 921.244815034 0.000000000 
+DOMINGOS Angel excluded 4 49.126028021 32.978126537 922.003645578 0.000000000 
+HILLING Sharon excluded 3 40.309868622 26.685882197 923.052352968 0.000000000 
+ 
+ITER CANDIDATE VOTES 
+1 FILO Kathleen 1,234.000000000 
+1 HAYWARD Geoff 1,002.000000000 
+1 DUNCAN Mike 728.000000000 
+1 FORD Izzy 651.000000000 
+1 FERMANIS Hemi 377.000000000 
+1 GALO Moze 237.000000000 
+1 PAINTING Zac 225.000000000 
+1 ELLIS Chris 221.000000000 
+1 ZHANG Yan 207.000000000 
+1 FINAU Jaistone 206.000000000 
+1 WILSON-POKOATI Ura 199.000000000 
+1 SAMUEL Siobhan 138.000000000 
+1 ALBERT Miriam 70.000000000 
+1 DOMINGOS Angel 38.000000000 
+1 HILLING Sharon 32.000000000 
+2 HAYWARD Geoff 957.388551956 
+2 FILO Kathleen 938.117956384 
+2 DUNCAN Mike 771.477720458 
+2 FORD Izzy 709.510407681 
+2 FERMANIS Hemi 422.477215221 
+2 GALO Moze 255.038799365 
+2 PAINTING Zac 245.496538231 
+2 ELLIS Chris 238.081197361 
+2 WILSON-POKOATI Ura 237.198419495 
+2 ZHANG Yan 224.976662509 
+2 FINAU Jaistone 220.337953897 
+2 SAMUEL Siobhan 153.828834587 
+2 ALBERT Miriam 80.386029173 
+2 DOMINGOS Angel 47.498564840 
+2 HILLING Sharon 39.597973401 
+3 FILO Kathleen 928.165995314 
+3 HAYWARD Geoff 924.921966102 
+3 DUNCAN Mike 778.452638853 
+3 FORD Izzy 716.967863842 
+3 FERMANIS Hemi 426.414692912 
+3 GALO Moze 257.724062603 
+3 PAINTING Zac 250.543649897 
+3 WILSON-POKOATI Ura 240.779490080 
+3 ELLIS Chris 239.948776854 
+3 ZHANG Yan 226.652594446 
+3 FINAU Jaistone 222.766705911 
+3 SAMUEL Siobhan 155.245716764 
+3 ALBERT Miriam 81.249478125 
+3 DOMINGOS Angel 48.170617478 
+3 HILLING Sharon 40.309868622 
+4 FILO Kathleen 931.800007230 
+4 HAYWARD Geoff 925.542294594 
+4 DUNCAN Mike 782.401958231 
+4 FORD Izzy 720.005846633 
+4 FERMANIS Hemi 429.668585611 
+4 GALO Moze 259.913209832 
+4 PAINTING Zac 251.530685483 
+4 ELLIS Chris 242.284501113 
+4 WILSON-POKOATI Ura 242.281813968 
+4 ZHANG Yan 229.371307008 
+4 FINAU Jaistone 223.603397012 
+4 SAMUEL Siobhan 159.845734804 
+4 ALBERT Miriam 84.646503923 
+4 DOMINGOS Angel 49.126028021 
+4 HILLING Sharon 0.000000000 
+5 FILO Kathleen 930.742309518 
+5 HAYWARD Geoff 924.273770845 
+5 DUNCAN Mike 785.240074845 
+5 FORD Izzy 729.591239242 
+5 FERMANIS Hemi 435.996500211 
+5 GALO Moze 262.274437796 
+5 PAINTING Zac 252.967354674 
+5 ELLIS Chris 248.883860144 
+5 WILSON-POKOATI Ura 247.174417523 
+5 ZHANG Yan 233.801312874 
+5 FINAU Jaistone 224.484112992 
+5 SAMUEL Siobhan 164.230449141 
+5 ALBERT Miriam 87.809050396 
+5 DOMINGOS Angel 0.000000000 
+5 HILLING Sharon 0.000000000 
+6 FILO Kathleen 929.670899366 
+6 HAYWARD Geoff 926.503508280 
+6 DUNCAN Mike 805.417310206 
+6 FORD Izzy 732.833113404 
+6 FERMANIS Hemi 446.666198724 
+6 GALO Moze 270.693871080 
+6 ELLIS Chris 263.691687068 
+6 PAINTING Zac 258.835476096 
+6 WILSON-POKOATI Ura 251.307083284 
+6 ZHANG Yan 239.800010882 
+6 FINAU Jaistone 227.032393558 
+6 SAMUEL Siobhan 172.646919374 
+6 ALBERT Miriam 0.000000000 
+6 DOMINGOS Angel 0.000000000 
+6 HILLING Sharon 0.000000000 
+7 FILO Kathleen 941.408052599 
+7 HAYWARD Geoff 933.502962655 
+7 DUNCAN Mike 831.613062989 
+7 FORD Izzy 752.006062288 
+7 FERMANIS Hemi 462.314171990 
+7 GALO Moze 288.209852291 
+7 ELLIS Chris 273.539879190 
+7 PAINTING Zac 273.186449768 
+7 WILSON-POKOATI Ura 265.743784599 
+7 ZHANG Yan 254.657500096 
+7 FINAU Jaistone 238.902285937 
+7 ALBERT Miriam 0.000000000 
+7 DOMINGOS Angel 0.000000000 
+7 HILLING Sharon 0.000000000 
+7 SAMUEL Siobhan 0.000000000 
+8 HAYWARD Geoff 921.297043305 
+8 FILO Kathleen 921.108650352 
+8 DUNCAN Mike 836.535803133 
+8 FORD Izzy 757.937038200 
+8 FERMANIS Hemi 466.620711886 
+8 GALO Moze 290.536837744 
+8 PAINTING Zac 276.143086415 
+8 ELLIS Chris 275.559038091 
+8 WILSON-POKOATI Ura 269.189915444 
+8 ZHANG Yan 256.714253183 
+8 FINAU Jaistone 240.772573684 
+8 ALBERT Miriam 0.000000000 
+8 DOMINGOS Angel 0.000000000 
+8 HILLING Sharon 0.000000000 
+8 SAMUEL Siobhan 0.000000000 
+9 HAYWARD Geoff 948.172656142 
+9 FILO Kathleen 938.167509700 
+9 DUNCAN Mike 853.569562832 
+9 FORD Izzy 798.228568327 
+9 FERMANIS Hemi 485.472726226 
+9 GALO Moze 347.977254451 
+9 PAINTING Zac 289.687285895 
+9 ELLIS Chris 287.183158574 
+9 WILSON-POKOATI Ura 280.336842585 
+9 ZHANG Yan 264.265790950 
+9 ALBERT Miriam 0.000000000 
+9 DOMINGOS Angel 0.000000000 
+9 FINAU Jaistone 0.000000000 
+9 HILLING Sharon 0.000000000 
+9 SAMUEL Siobhan 0.000000000 
+10 FILO Kathleen 920.010666458 
+10 HAYWARD Geoff 917.624136164 
+10 DUNCAN Mike 862.034229626 
+10 FORD Izzy 807.476426566 
+10 FERMANIS Hemi 491.345880664 
+10 GALO Moze 352.075284542 
+10 PAINTING Zac 295.402114952 
+10 ELLIS Chris 290.202851274 
+10 WILSON-POKOATI Ura 285.258002528 
+10 ZHANG Yan 267.190599516 
+10 ALBERT Miriam 0.000000000 
+10 DOMINGOS Angel 0.000000000 
+10 FINAU Jaistone 0.000000000 
+10 HILLING Sharon 0.000000000 
+10 SAMUEL Siobhan 0.000000000 
+11 FILO Kathleen 967.005988198 
+11 HAYWARD Geoff 926.832558692 
+11 DUNCAN Mike 903.271037461 
+11 FORD Izzy 829.593616618 
+11 FERMANIS Hemi 511.547923846 
+11 GALO Moze 371.875581106 
+11 ELLIS Chris 314.139313065 
+11 PAINTING Zac 312.542129963 
+11 WILSON-POKOATI Ura 306.801018517 
+11 ALBERT Miriam 0.000000000 
+11 DOMINGOS Angel 0.000000000 
+11 FINAU Jaistone 0.000000000 
+11 HILLING Sharon 0.000000000 
+11 SAMUEL Siobhan 0.000000000 
+11 ZHANG Yan 0.000000000 
+12 DUNCAN Mike 914.422975279 
+12 HAYWARD Geoff 912.693265331 
+12 FILO Kathleen 909.866666336 
+12 FORD Izzy 843.075855964 
+12 FERMANIS Hemi 522.801791400 
+12 GALO Moze 378.108925410 
+12 ELLIS Chris 320.000442341 
+12 PAINTING Zac 318.558942378 
+12 WILSON-POKOATI Ura 316.007319930 
+12 ALBERT Miriam 0.000000000 
+12 DOMINGOS Angel 0.000000000 
+12 FINAU Jaistone 0.000000000 
+12 HILLING Sharon 0.000000000 
+12 SAMUEL Siobhan 0.000000000 
+12 ZHANG Yan 0.000000000 
+13 FILO Kathleen 907.880235364 
+13 HAYWARD Geoff 907.706154000 
+13 DUNCAN Mike 907.637217162 
+13 FORD Izzy 846.717223186 
+13 FERMANIS Hemi 524.452644353 
+13 GALO Moze 379.511286793 
+13 ELLIS Chris 322.170888741 
+13 PAINTING Zac 319.998194546 
+13 WILSON-POKOATI Ura 317.393392031 
+13 ALBERT Miriam 0.000000000 
+13 DOMINGOS Angel 0.000000000 
+13 FINAU Jaistone 0.000000000 
+13 HILLING Sharon 0.000000000 
+13 SAMUEL Siobhan 0.000000000 
+13 ZHANG Yan 0.000000000 
+14 DUNCAN Mike 906.248499411 
+14 HAYWARD Geoff 906.129431331 
+14 FILO Kathleen 906.114886490 
+14 FORD Izzy 847.914165393 
+14 FERMANIS Hemi 525.110291370 
+14 GALO Moze 379.996011136 
+14 ELLIS Chris 322.832362892 
+14 PAINTING Zac 320.490245577 
+14 WILSON-POKOATI Ura 317.941434409 
+14 ALBERT Miriam 0.000000000 
+14 DOMINGOS Angel 0.000000000 
+14 FINAU Jaistone 0.000000000 
+14 HILLING Sharon 0.000000000 
+14 SAMUEL Siobhan 0.000000000 
+14 ZHANG Yan 0.000000000 
+15 FILO Kathleen 954.781359433 
+15 HAYWARD Geoff 941.370789668 
+15 DUNCAN Mike 939.053763465 
+15 FORD Izzy 900.495314400 
+15 FERMANIS Hemi 558.601412101 
+15 GALO Moze 412.283225368 
+15 ELLIS Chris 346.422082662 
+15 PAINTING Zac 346.189105087 
+15 ALBERT Miriam 0.000000000 
+15 DOMINGOS Angel 0.000000000 
+15 FINAU Jaistone 0.000000000 
+15 HILLING Sharon 0.000000000 
+15 SAMUEL Siobhan 0.000000000 
+15 WILSON-POKOATI Ura 0.000000000 
+15 ZHANG Yan 0.000000000 
+16 FORD Izzy 927.174005849 
+16 DUNCAN Mike 915.111973773 
+16 HAYWARD Geoff 911.685612463 
+16 FILO Kathleen 910.110162920 
+16 FERMANIS Hemi 574.760750381 
+16 GALO Moze 424.652719173 
+16 ELLIS Chris 361.070377956 
+16 PAINTING Zac 357.617684039 
+16 ALBERT Miriam 0.000000000 
+16 DOMINGOS Angel 0.000000000 
+16 FINAU Jaistone 0.000000000 
+16 HILLING Sharon 0.000000000 
+16 SAMUEL Siobhan 0.000000000 
+16 WILSON-POKOATI Ura 0.000000000 
+16 ZHANG Yan 0.000000000 
+17 DUNCAN Mike 907.146273599 
+17 FORD Izzy 906.200234204 
+17 HAYWARD Geoff 905.043130302 
+17 FILO Kathleen 904.983560067 
+17 FERMANIS Hemi 582.585980918 
+17 GALO Moze 435.189088870 
+17 ELLIS Chris 368.171128625 
+17 PAINTING Zac 363.403154718 
+17 ALBERT Miriam 0.000000000 
+17 DOMINGOS Angel 0.000000000 
+17 FINAU Jaistone 0.000000000 
+17 HILLING Sharon 0.000000000 
+17 SAMUEL Siobhan 0.000000000 
+17 WILSON-POKOATI Ura 0.000000000 
+17 ZHANG Yan 0.000000000 
+18 FORD Izzy 901.529729202 
+18 DUNCAN Mike 900.437544597 
+18 HAYWARD Geoff 899.587485268 
+18 FILO Kathleen 899.438575175 
+18 FERMANIS Hemi 587.017309931 
+18 GALO Moze 440.306003625 
+18 ELLIS Chris 372.397819660 
+18 PAINTING Zac 366.682699222 
+18 ALBERT Miriam 0.000000000 
+18 DOMINGOS Angel 0.000000000 
+18 FINAU Jaistone 0.000000000 
+18 HILLING Sharon 0.000000000 
+18 SAMUEL Siobhan 0.000000000 
+18 WILSON-POKOATI Ura 0.000000000 
+18 ZHANG Yan 0.000000000 
+19 FORD Izzy 897.648854342 
+19 DUNCAN Mike 897.391163095 
+19 HAYWARD Geoff 896.840880000 
+19 FILO Kathleen 896.782198363 
+19 FERMANIS Hemi 589.439491482 
+19 GALO Moze 443.256582223 
+19 ELLIS Chris 374.641415122 
+19 PAINTING Zac 368.476629521 
+19 ALBERT Miriam 0.000000000 
+19 DOMINGOS Angel 0.000000000 
+19 FINAU Jaistone 0.000000000 
+19 HILLING Sharon 0.000000000 
+19 SAMUEL Siobhan 0.000000000 
+19 WILSON-POKOATI Ura 0.000000000 
+19 ZHANG Yan 0.000000000 
+20 FORD Izzy 895.790617777 
+20 DUNCAN Mike 895.582286680 
+20 HAYWARD Geoff 895.309844301 
+20 FILO Kathleen 895.271295372 
+20 FERMANIS Hemi 590.757663352 
+20 GALO Moze 444.836317905 
+20 ELLIS Chris 375.879579135 
+20 PAINTING Zac 369.452510480 
+20 ALBERT Miriam 0.000000000 
+20 DOMINGOS Angel 0.000000000 
+20 FINAU Jaistone 0.000000000 
+20 HILLING Sharon 0.000000000 
+20 SAMUEL Siobhan 0.000000000 
+20 WILSON-POKOATI Ura 0.000000000 
+20 ZHANG Yan 0.000000000 
+21 FORD Izzy 894.731911672 
+21 DUNCAN Mike 894.633150235 
+21 HAYWARD Geoff 894.480054491 
+21 FILO Kathleen 894.460582321 
+21 FERMANIS Hemi 591.474019000 
+21 GALO Moze 445.700373398 
+21 ELLIS Chris 376.548594538 
+21 PAINTING Zac 369.983333014 
+21 ALBERT Miriam 0.000000000 
+21 DOMINGOS Angel 0.000000000 
+21 FINAU Jaistone 0.000000000 
+21 HILLING Sharon 0.000000000 
+21 SAMUEL Siobhan 0.000000000 
+21 WILSON-POKOATI Ura 0.000000000 
+21 ZHANG Yan 0.000000000 
+22 HAYWARD Geoff 986.579862243 
+22 FORD Izzy 943.625769786 
+22 FILO Kathleen 927.631160821 
+22 DUNCAN Mike 913.928557980 
+22 FERMANIS Hemi 642.318358491 
+22 GALO Moze 482.755639813 
+22 ELLIS Chris 414.600448349 
+22 ALBERT Miriam 0.000000000 
+22 DOMINGOS Angel 0.000000000 
+22 FINAU Jaistone 0.000000000 
+22 HILLING Sharon 0.000000000 
+22 PAINTING Zac 0.000000000 
+22 SAMUEL Siobhan 0.000000000 
+22 WILSON-POKOATI Ura 0.000000000 
+22 ZHANG Yan 0.000000000 
+23 DUNCAN Mike 919.735457285 
+23 FORD Izzy 918.673311784 
+23 FILO Kathleen 909.474844210 
+23 HAYWARD Geoff 901.118982462 
+23 FERMANIS Hemi 671.975097237 
+23 GALO Moze 517.181219085 
+23 ELLIS Chris 437.659671047 
+23 ALBERT Miriam 0.000000000 
+23 DOMINGOS Angel 0.000000000 
+23 FINAU Jaistone 0.000000000 
+23 HILLING Sharon 0.000000000 
+23 PAINTING Zac 0.000000000 
+23 SAMUEL Siobhan 0.000000000 
+23 WILSON-POKOATI Ura 0.000000000 
+23 ZHANG Yan 0.000000000 
+24 FORD Izzy 896.847569620 
+24 DUNCAN Mike 893.878986798 
+24 HAYWARD Geoff 892.815921332 
+24 FILO Kathleen 891.385341900 
+24 FERMANIS Hemi 688.542852311 
+24 GALO Moze 536.959287601 
+24 ELLIS Chris 453.699664851 
+24 ALBERT Miriam 0.000000000 
+24 DOMINGOS Angel 0.000000000 
+24 FINAU Jaistone 0.000000000 
+24 HILLING Sharon 0.000000000 
+24 PAINTING Zac 0.000000000 
+24 SAMUEL Siobhan 0.000000000 
+24 WILSON-POKOATI Ura 0.000000000 
+24 ZHANG Yan 0.000000000 
+25 DUNCAN Mike 977.045516815 
+25 FORD Izzy 943.221091754 
+25 FILO Kathleen 925.545480230 
+25 HAYWARD Geoff 925.219043677 
+25 FERMANIS Hemi 769.366053528 
+25 GALO Moze 608.313873930 
+25 ALBERT Miriam 0.000000000 
+25 DOMINGOS Angel 0.000000000 
+25 ELLIS Chris 0.000000000 
+25 FINAU Jaistone 0.000000000 
+25 HILLING Sharon 0.000000000 
+25 PAINTING Zac 0.000000000 
+25 SAMUEL Siobhan 0.000000000 
+25 WILSON-POKOATI Ura 0.000000000 
+25 ZHANG Yan 0.000000000 
+26 FORD Izzy 906.508620702 
+26 HAYWARD Geoff 892.288396006 
+26 DUNCAN Mike 891.802192101 
+26 FILO Kathleen 890.962268058 
+26 FERMANIS Hemi 820.328429502 
+26 GALO Moze 668.580279276 
+26 ALBERT Miriam 0.000000000 
+26 DOMINGOS Angel 0.000000000 
+26 ELLIS Chris 0.000000000 
+26 FINAU Jaistone 0.000000000 
+26 HILLING Sharon 0.000000000 
+26 PAINTING Zac 0.000000000 
+26 SAMUEL Siobhan 0.000000000 
+26 WILSON-POKOATI Ura 0.000000000 
+26 ZHANG Yan 0.000000000 
+27 FORD Izzy 869.496769361 
+27 DUNCAN Mike 867.404798294 
+27 HAYWARD Geoff 863.056457026 
+27 FILO Kathleen 862.699621248 
+27 FERMANIS Hemi 852.506219482 
+27 GALO Moze 707.259924176 
+27 ALBERT Miriam 0.000000000 
+27 DOMINGOS Angel 0.000000000 
+27 ELLIS Chris 0.000000000 
+27 FINAU Jaistone 0.000000000 
+27 HILLING Sharon 0.000000000 
+27 PAINTING Zac 0.000000000 
+27 SAMUEL Siobhan 0.000000000 
+27 WILSON-POKOATI Ura 0.000000000 
+27 ZHANG Yan 0.000000000 
+ 
+Calculator commentary from last iteration... 
+ 
+FILO, elected at iteration 1, reason: Candidate received 1234.000000000 votes and quota was 927.500000001  
+HAYWARD, elected at iteration 1, reason: Candidate received 1002.000000000 votes and quota was 
+927.500000001 
+HILLING, excluded at iteration 3, reason: Candidate received the lowest vote count 40.309868622, less than the 
+second lowest by more than total surplus (6.983255480) 
+DOMINGOS, excluded at iteration 4, reason: Candidate received the lowest vote count 49.126028021, less than 
+the second lowest by more than total surplus (13.335010668) 
+ALBERT, excluded at iteration 5, reason: Candidate received the lowest vote count 87.809050396, less than the 
+second lowest by more than total surplus (12.526450295) 
+SAMUEL, excluded at iteration 6, reason: Candidate received the lowest vote count 172.646919374, less than the 
+second lowest by more than total surplus (14.474917204) 
+FINAU, excluded at iteration 8, reason: Candidate received the lowest vote count 240.772573684, less than the 
+second lowest by more than total surplus (4.934043177) 
+ZHANG, excluded at iteration 10, reason: Candidate received the lowest vote count 267.190599516, less than the 
+second lowest by more than total surplus (8.094738524) 
+DUNCAN, elected at iteration 12, reason: Candidate received 914.422975279 votes and quota was 
+905.922697395 
+WILSON-POKOATI, excluded at iteration 14, reason: Candidate received the lowest vote count 317.941434409, 
+less than the second lowest by more than total surplus (2.104153226) 
+FORD, elected at iteration 15, reason: Candidate received 900.495314400 votes and quota was 899.866175365  
+PAINTING, excluded at iteration 21, reason: Candidate received the lowest vote count 369.983333014, less than 
+the second lowest by more than total surplus (3.631019603) 
+ELLIS, excluded at iteration 24, reason: Candidate received the lowest vote count 453.699664851, less than the 
+second lowest by more than total surplus (72.174736706) 
+FERMANIS, elected at iteration 27, reason: Candidate received 852.506219482 votes and quota was 
+837.070631598 
+GALO, excluded at iteration 27, reason: All available seats were filled 
+ 
+ 
+Parirua Māori Ward 
+ 
+Result type: Progress 
+Number of vacancies: 1 
+Quota at first iteration: 792. 
+ 
+CANDIDATE STATUS ITER VOTES NTV QUOTA KEEP 
+WIHAPI Kylie elected 3 790.000000000 63.000000000 761.000000000 1.000000000 
+TE HUIA Jess excluded 3 731.000000000 63.000000000 761.000000000 0.000000000 
+ALBERT Raniera (Daniel) excluded 2 253.000000000 17.000000000 784.000000000 0.000000000 
+RIMENE Rawinia excluded 1 164.000000000 0.000000000 792.000000000 0.000000000 
+ 
+ITER CANDIDATE VOTES 
+1 WIHAPI Kylie 630.000000000 
+1 TE HUIA Jess 575.000000000 
+1 ALBERT Raniera (Daniel) 215.000000000 
+1 RIMENE Rawinia 164.000000000 
+2 WIHAPI Kylie 681.000000000 
+2 TE HUIA Jess 633.000000000 
+2 ALBERT Raniera (Daniel) 253.000000000 
+2 RIMENE Rawinia 0.000000000 
+3 WIHAPI Kylie 790.000000000 
+3 TE HUIA Jess 731.000000000 
+3 ALBERT Raniera (Daniel) 0.000000000 
+3 RIMENE Rawinia 0.000000000 
+ 
+Calculator commentary from last iteration... 
+ 
+RIMENE, excluded at iteration 1, reason: Candidate received the lowest vote count 164  
+ALBERT, excluded at iteration 2, reason: Candidate received the lowest vote count 253  
+WIHAPI, elected at iteration 3, reason: Candidate received 790 votes and absolute majority of votes was 761  
+TE HUIA, excluded at iteration 3, reason: All available seats were filled  
+ 
+ 

@@ -1,0 +1,492 @@
+ 
+ 
+Greater Wellington Regional Council 
+ 
+2025 Triennial Elections 
+ 
+PROGRESS RESULT 
+ 
+The progress result for the Greater Wellington Regional Council elections held on  Saturday 11th October  is as 
+follows. 
+ 
+This result is based upon the counting of approximately 85% of the returned voting papers.  The progress 
+result does not include some special votes and voting papers returned today that are still in transit to the 
+processing centre.  The outcome of these elections may change once all voting papers have been counted. 
+ 
+Kāpiti Coast Regional Constituency (1 vacancy) 
+  
+GAYLOR Penny  elected 
+ 
+FERGUSON Sam  excluded 
+ 
+The final absolute majority of votes (final quota) as determined at the last iteration was 5,999.  There were 21 
+informal votes and 1,082 blank votes. 
+ 
+ 
+Porirua-Tawa Regional Constituency (2 vacancies) 
+  
+RHODES Phil  elected 
+JOHNSTONE Claire (Independent) elected 
+ 
+ROPATA Hikitia (Independent) excluded 
+GASKELL Grenville (Independent) excluded 
+HICKS Daniel (Independent) excluded 
+ 
+The final absolute majority of votes (final quota) as determined at the last iteration was 4,498.65.  There were 81 
+informal votes and 1,307 blank votes. 
+ 
+ 
+Te Awa Kairangi ki Uta/Upper Hutt Regional Constituency (1 vacancy) 
+  
+As the number of nominations received did not exceed the number of vacancies, Ros CONNELLY is 
+elected unopposed. 
+ 
+ 
+ 
+Te Awa Kairangi ki Tai/Lower Hutt Regional Constituency (3 vacancies) 
+  
+DUTHIE Quentin (Green Party) elected 
+TUPOU Gabriel (Independent) elected 
+ELDER Nigel (ACT Local: Real Change. Lower Rates.) elected 
+ 
+FISHER Mike (Independent) excluded 
+STEVENSON Mike (Independent) excluded 
+SHAND Matt  excluded 
+FARUQUE Omar (Independent) excluded 
+MURPHY Tom (Independent) excluded 
+ 
+The final absolute majority of votes (final quota) as determined at the last iteration was 5,168.46.  There were 723 
+informal votes and 1,797 blank votes. 
+ 
+ 
+Pōneke/Wellington Regional Constituency (5 vacancies) 
+  
+WOOLF Simon (Independent) elected 
+PONTER Daran (Labour) elected 
+SAW Yadana (Green Party) elected 
+FREE Sarah (Independent) elected 
+JAMES Tom (Labour) elected 
+ 
+HURDLE Alice Claire (ACT Local: Real Change. Lower Rates.) excluded 
+HUGHES Glenda (Independent Former Councillor) excluded 
+KAY Tom (Independent) excluded 
+PEACH Henry (Green Party) excluded 
+MCFADGEN Belinda  excluded 
+KELYNACK Mark (Independent) excluded 
+ 
+The final absolute majority of votes (final quota) as determined at the last iteration was 8,301.31.  There were 304 
+informal votes and 2,369 blank votes. 
+ 
+ 
+Wairarapa Regional Constituency (1 vacancy) 
+  
+STAPLES Adrienne (Independent) elected 
+ 
+PLIMMER Alistair  excluded 
+ 
+The final absolute majority of votes (final quota) as determined at the last iteration was 6,388.  There were 15 
+informal votes and 1,237 blank votes. 
+ 
+ 
+Te Upoko o te ika a Maui Maori Regional Constituency (1 vacancy) 
+  
+As the number of nominations received did not exceed the number of vacancies, Shamia MAKARINI is 
+elected unopposed. 
+ 
+ 
+Māori Constituency Poll (1 vacancy) Votes Received 
+ 
+I VOTE TO KEEP THE MĀORI CONSTITUENCY 84,067 
+ 
+I VOTE TO REMOVE THE MĀORI CONSTITUENCY 52,203 
+ 
+INFORMAL  34 
+BLANK VOTING PAPERS  11,927 
+ 
+Warwick Lampp 
+Electoral Officer 
+Greater Wellington Regional Council 
+11 October 2025 
+ 
+Greater Wellington Regional Council 
+2025 Triennial Elections 
+ 
+Kāpiti Coast Regional Constituency 
+ 
+Result type: Progress 
+Number of vacancies: 1 
+Quota at first iteration: 5,999. 
+ 
+Legend... 
+ 
+ITER The iteration number at which a candidate is elected or rejected 
+VOTES The votes received by the candidate at the point of election or exclusion 
+QUOTA The quota or the absolute majority determined at the iteration 
+NTV The number of non-transferable votes determined at the iteration 
+KEEP The candidate's final keep value determined at the last iteration 
+SURPLUS The number of transferable votes at the iteration 
+ 
+ 
+CANDIDATE STATUS ITER VOTES NTV QUOTA KEEP 
+GAYLOR Penny elected 1 6,555.000000000 0.000000000 5,999.000000000 1.000000000 
+FERGUSON Sam excluded 1 5,442.000000000 0.000000000 5,999.000000000 0.000000000 
+ 
+ITER CANDIDATE VOTES 
+1 GAYLOR Penny 6,555.000000000 
+1 FERGUSON Sam 5,442.000000000 
+ 
+Calculator commentary from last iteration... 
+ 
+GAYLOR, elected at iteration 1, reason: Candidate received 6555 votes and absolute majority of votes was 5999  
+FERGUSON, excluded at iteration 1, reason: All available seats were filled  
+ 
+ 
+Porirua-Tawa Regional Constituency 
+ 
+Result type: Progress 
+Number of vacancies: 2 
+Quota at first iteration: 4,857.333333334 
+ 
+CANDIDATE STATUS ITER VOTES NTV QUOTA KEEP 
+RHODES Phil elected 3 5,722.000000000 603.000000000 4,656.333333334 0.813759758 
+JOHNSTONE Claire elected 4 4,963.607595632 1,076.050214680 4,498.649928441 1.000000000 
+ROPATA Hikitia excluded 4 3,876.008854412 1,076.050214680 4,498.649928441 0.000000000 
+GASKELL Grenville excluded 2 2,714.000000000 155.000000000 4,805.666666667 0.000000000 
+HICKS Daniel excluded 1 1,175.000000000 0.000000000 4,857.333333334 0.000000000 
+ 
+ITER CANDIDATE VOTES 
+1 RHODES Phil 4,399.000000000 
+1 JOHNSTONE Claire 3,284.000000000 
+1 ROPATA Hikitia 3,219.000000000 
+1 GASKELL Grenville 2,495.000000000 
+1 HICKS Daniel 1,175.000000000 
+2 RHODES Phil 4,657.000000000 
+2 JOHNSTONE Claire 3,652.000000000 
+2 ROPATA Hikitia 3,394.000000000 
+2 GASKELL Grenville 2,714.000000000 
+2 HICKS Daniel 0.000000000 
+3 RHODES Phil 5,722.000000000 
+3 JOHNSTONE Claire 4,536.000000000 
+3 ROPATA Hikitia 3,711.000000000 
+3 GASKELL Grenville 0.000000000 
+3 HICKS Daniel 0.000000000 
+4 JOHNSTONE Claire 4,963.607595632 
+4 RHODES Phil 4,656.333335276 
+4 ROPATA Hikitia 3,876.008854412 
+4 GASKELL Grenville 0.000000000 
+4 HICKS Daniel 0.000000000 
+ 
+Calculator commentary from last iteration... 
+ 
+HICKS, excluded at iteration 1, reason: Candidate received the lowest vote count 1175.000000000, less than the 
+second lowest by more than total surplus (0.000000000) 
+GASKELL, excluded at iteration 2, reason: Candidate received the lowest vote count 2714.000000000, less than 
+the second lowest by more than total surplus (0.000000000) 
+RHODES, elected at iteration 3, reason: Candidate received 5722.000000000 votes and quota was 
+4656.333333334 
+JOHNSTONE, elected at iteration 4, reason: Candidate received 4963.607595632 votes and quota was 
+4498.649928441 
+ROPATA, excluded at iteration 4, reason: All available seats were filled  
+ 
+ 
+Te Awa Kairangi ki Tai/Lower Hutt Regional Constituency 
+ 
+Result type: Progress 
+Number of vacancies: 3 
+Quota at first iteration: 5,480.500000001 
+ 
+CANDIDATE STATUS ITER VOTES NTV QUOTA KEEP 
+DUTHIE Quentin elected 1 5,954.000000000 0.000000000 5,480.500000001 0.805097163 
+TUPOU Gabriel elected 5 5,521.356602503 228.100055372 5,423.474986158 0.865068928 
+ELDER Nigel elected 10 5,713.599807787 1,248.149796849 5,168.462550788 1.000000000 
+FISHER Mike excluded 10 3,686.727452405 1,248.149796849 5,168.462550788 0.000000000 
+STEVENSON Mike excluded 9 2,728.901581247 662.155080940 5,314.961229766 0.000000000 
+SHAND Matt excluded 5 1,294.429506921 228.100055372 5,423.474986158 0.000000000 
+FARUQUE Omar excluded 4 1,160.599862913 124.392527759 5,449.401868061 0.000000000 
+MURPHY Tom excluded 2 920.482280544 43.262344192 5,469.684413953 0.000000000 
+ 
+ITER CANDIDATE VOTES 
+1 DUTHIE Quentin 5,954.000000000 
+1 TUPOU Gabriel 4,787.000000000 
+1 ELDER Nigel 4,459.000000000 
+1 STEVENSON Mike 1,950.000000000 
+1 FISHER Mike 1,820.000000000 
+1 SHAND Matt 1,044.000000000 
+1 FARUQUE Omar 1,014.000000000 
+1 MURPHY Tom 894.000000000 
+2 DUTHIE Quentin 5,480.500004928 
+2 TUPOU Gabriel 4,983.986813536 
+2 ELDER Nigel 4,484.050805920 
+2 STEVENSON Mike 1,970.199697472 
+2 FISHER Mike 1,880.519566048 
+2 SHAND Matt 1,096.407876512 
+2 FARUQUE Omar 1,062.590610848 
+2 MURPHY Tom 920.482280544 
+3 DUTHIE Quentin 5,548.688926280 
+3 TUPOU Gabriel 5,122.955693874 
+3 ELDER Nigel 4,590.087183369 
+3 STEVENSON Mike 2,117.426753184 
+3 FISHER Mike 2,097.060116157 
+3 SHAND Matt 1,180.566882960 
+3 FARUQUE Omar 1,150.116909129 
+3 MURPHY Tom 0.000000000 
+4 DUTHIE Quentin 5,451.725617160 
+4 TUPOU Gabriel 5,164.983830178 
+4 ELDER Nigel 4,595.433008193 
+4 STEVENSON Mike 2,122.050169248 
+4 FISHER Mike 2,110.689561429 
+4 SHAND Matt 1,192.125423120 
+4 FARUQUE Omar 1,160.599862913 
+4 MURPHY Tom 0.000000000 
+5 DUTHIE Quentin 5,579.321386952 
+5 TUPOU Gabriel 5,521.356602503 
+5 ELDER Nigel 4,735.743522742 
+5 FISHER Mike 2,299.509992089 
+5 STEVENSON Mike 2,263.538933421 
+5 SHAND Matt 1,294.429506921 
+5 FARUQUE Omar 0.000000000 
+5 MURPHY Tom 0.000000000 
+6 TUPOU Gabriel 5,805.167194136 
+6 DUTHIE Quentin 5,620.373773983 
+6 ELDER Nigel 4,893.900902992 
+6 FISHER Mike 2,586.968358154 
+6 STEVENSON Mike 2,583.969510449 
+6 FARUQUE Omar 0.000000000 
+6 MURPHY Tom 0.000000000 
+6 SHAND Matt 0.000000000 
+7 TUPOU Gabriel 5,493.471073126 
+7 DUTHIE Quentin 5,478.199746314 
+7 ELDER Nigel 4,957.997379691 
+7 FISHER Mike 2,745.388973330 
+7 STEVENSON Mike 2,674.619215876 
+7 FARUQUE Omar 0.000000000 
+7 MURPHY Tom 0.000000000 
+7 SHAND Matt 0.000000000 
+8 TUPOU Gabriel 5,402.860111602 
+8 DUTHIE Quentin 5,373.720638364 
+8 ELDER Nigel 4,984.667028756 
+8 FISHER Mike 2,815.731998030 
+8 STEVENSON Mike 2,711.445691160 
+8 FARUQUE Omar 0.000000000 
+8 MURPHY Tom 0.000000000 
+8 SHAND Matt 0.000000000 
+9 TUPOU Gabriel 5,345.580685073 
+9 DUTHIE Quentin 5,340.485900895 
+9 ELDER Nigel 4,996.950199600 
+9 FISHER Mike 2,847.926552245 
+9 STEVENSON Mike 2,728.901581247 
+9 FARUQUE Omar 0.000000000 
+9 MURPHY Tom 0.000000000 
+9 SHAND Matt 0.000000000 
+10 TUPOU Gabriel 5,773.607110634 
+10 ELDER Nigel 5,713.599807787 
+10 DUTHIE Quentin 5,499.915832325 
+10 FISHER Mike 3,686.727452405 
+10 FARUQUE Omar 0.000000000 
+10 MURPHY Tom 0.000000000 
+10 SHAND Matt 0.000000000 
+10 STEVENSON Mike 0.000000000 
+ 
+Calculator commentary from last iteration... 
+ 
+DUTHIE, elected at iteration 1, reason: Candidate received 5954.000000000 votes and quota was 
+5480.500000001 
+MURPHY, excluded at iteration 2, reason: Candidate received the lowest vote count 920.482280544, less than the 
+second lowest by more than total surplus (10.815590975) 
+FARUQUE, excluded at iteration 4, reason: Candidate received the lowest vote count 1160.599862913, less than 
+the second lowest by more than total surplus (2.323749099) 
+TUPOU, elected at iteration 5, reason: Candidate received 5521.356602503 votes and quota was 5423.474986158  
+SHAND, excluded at iteration 5, reason: Candidate received the lowest vote count 1294.429506921, less than the 
+second lowest by more than total surplus (253.728017139) 
+STEVENSON, excluded at iteration 9, reason: Candidate received the lowest vote count 2728.901581247, less 
+than the second lowest by more than total surplus (56.144126436) 
+ELDER, elected at iteration 10, reason: Candidate received 5713.599807787 votes and quota was 
+5168.462550788 
+FISHER, excluded at iteration 10, reason: All available seats were filled  
+ 
+ 
+Pōneke/Wellington Regional Constituency 
+ 
+Result type: Progress 
+Number of vacancies: 5 
+Quota at first iteration: 8,935.333333334 
+ 
+CANDIDATE STATUS ITER VOTES NTV QUOTA KEEP 
+WOOLF Simon elected 1 9,415.000000000 0.000000000 8,935.333333334 0.699462665 
+PONTER Daran elected 2 9,012.551247700 266.606088970 8,890.898985172 0.738210216 
+SAW Yadana elected 5 9,295.064759727 826.150087613 8,797.641652065 0.775986982 
+FREE Sarah elected 11 8,721.365009825 3,804.120842128 8,301.313192979 1.000000000 
+JAMES Tom elected 11 8,617.355867902 3,804.120842128 8,301.313192979 1.000000000 
+HURDLE Alice Claire excluded 11 6,760.617219321 3,804.120842128 8,301.313192979 0.000000000 
+HUGHES Glenda excluded 9 4,582.316617907 1,997.031463447 8,602.494756093 0.000000000 
+KAY Tom excluded 7 4,101.160965463 997.862188702 8,769.022968550 0.000000000 
+PEACH Henry excluded 4 3,189.295245911 611.877483962 8,833.353752674 0.000000000 
+MCFADGEN Belinda excluded 2 2,539.792281690 266.606088970 8,890.898985172 0.000000000 
+KELYNACK Mark excluded 1 961.000000000 0.000000000 8,935.333333334 0.000000000 
+ 
+ITER CANDIDATE VOTES 
+1 WOOLF Simon 9,415.000000000 
+1 PONTER Daran 8,894.000000000 
+1 SAW Yadana 7,177.000000000 
+1 FREE Sarah 5,324.000000000 
+1 HURDLE Alice Claire 5,066.000000000 
+1 JAMES Tom 4,866.000000000 
+1 HUGHES Glenda 3,670.000000000 
+1 KAY Tom 2,902.000000000 
+1 PEACH Henry 2,902.000000000 
+1 MCFADGEN Belinda 2,435.000000000 
+1 KELYNACK Mark 961.000000000 
+2 WOOLF Simon 9,083.385593030 
+2 PONTER Daran 9,012.551247700 
+2 SAW Yadana 7,202.527102090 
+2 FREE Sarah 5,474.868684380 
+2 HURDLE Alice Claire 5,269.282138070 
+2 JAMES Tom 4,933.257992460 
+2 HUGHES Glenda 3,852.339599360 
+2 KAY Tom 3,052.956877160 
+2 PEACH Henry 2,924.432395090 
+2 MCFADGEN Belinda 2,539.792281690 
+2 KELYNACK Mark 0.000000000 
+3 PONTER Daran 9,162.270495217 
+3 WOOLF Simon 9,119.514487916 
+3 SAW Yadana 7,543.861227791 
+3 FREE Sarah 5,886.762867669 
+3 HURDLE Alice Claire 5,412.512386499 
+3 JAMES Tom 5,177.771476251 
+3 HUGHES Glenda 4,033.762866871 
+3 KAY Tom 3,589.165292851 
+3 PEACH Henry 3,165.613290065 
+3 KELYNACK Mark 0.000000000 
+3 MCFADGEN Belinda 0.000000000 
+4 WOOLF Simon 8,884.862057083 
+4 PONTER Daran 8,879.491116709 
+4 SAW Yadana 7,597.371304178 
+4 FREE Sarah 5,964.896492286 
+4 HURDLE Alice Claire 5,454.452156925 
+4 JAMES Tom 5,292.030953529 
+4 HUGHES Glenda 4,112.204780283 
+4 KAY Tom 3,625.518409134 
+4 PEACH Henry 3,189.295245911 
+4 KELYNACK Mark 0.000000000 
+4 MCFADGEN Belinda 0.000000000 
+5 SAW Yadana 9,295.064759727 
+5 PONTER Daran 9,196.763451761 
+5 WOOLF Simon 8,879.284927100 
+5 FREE Sarah 6,130.041821230 
+5 JAMES Tom 5,729.326812901 
+5 HURDLE Alice Claire 5,473.932374397 
+5 HUGHES Glenda 4,149.477198655 
+5 KAY Tom 3,931.958566616 
+5 KELYNACK Mark 0.000000000 
+5 MCFADGEN Belinda 0.000000000 
+5 PEACH Henry 0.000000000 
+6 PONTER Daran 8,933.097927332 
+6 SAW Yadana 8,868.562226722 
+6 WOOLF Simon 8,852.860279098 
+6 FREE Sarah 6,246.554382787 
+6 JAMES Tom 6,002.434447249 
+6 HURDLE Alice Claire 5,492.971569865 
+6 HUGHES Glenda 4,197.556916943 
+6 KAY Tom 4,066.197290568 
+6 KELYNACK Mark 0.000000000 
+6 MCFADGEN Belinda 0.000000000 
+6 PEACH Henry 0.000000000 
+7 PONTER Daran 8,807.681420360 
+7 SAW Yadana 8,804.985572449 
+7 WOOLF Simon 8,795.977659232 
+7 FREE Sarah 6,287.886917111 
+7 JAMES Tom 6,085.438184133 
+7 HURDLE Alice Claire 5,506.051798215 
+7 HUGHES Glenda 4,224.955294335 
+7 KAY Tom 4,101.160965463 
+7 KELYNACK Mark 0.000000000 
+7 MCFADGEN Belinda 0.000000000 
+7 PEACH Henry 0.000000000 
+8 SAW Yadana 9,761.448884926 
+8 PONTER Daran 9,269.255668077 
+8 WOOLF Simon 9,105.342471159 
+8 JAMES Tom 6,897.583215630 
+8 FREE Sarah 6,894.593148755 
+8 HURDLE Alice Claire 5,637.738346254 
+8 HUGHES Glenda 4,423.699463221 
+8 KAY Tom 0.000000000 
+8 KELYNACK Mark 0.000000000 
+8 MCFADGEN Belinda 0.000000000 
+8 PEACH Henry 0.000000000 
+9 PONTER Daran 9,005.911110948 
+9 SAW Yadana 8,777.053805312 
+9 WOOLF Simon 8,757.311612719 
+9 JAMES Tom 7,558.098543300 
+9 FREE Sarah 7,218.078487335 
+9 HURDLE Alice Claire 5,716.198359032 
+9 HUGHES Glenda 4,582.316617907 
+9 KAY Tom 0.000000000 
+9 KELYNACK Mark 0.000000000 
+9 MCFADGEN Belinda 0.000000000 
+9 PEACH Henry 0.000000000 
+10 WOOLF Simon 9,871.675303423 
+10 PONTER Daran 9,029.375650489 
+10 SAW Yadana 8,803.457917461 
+10 FREE Sarah 8,212.103335451 
+10 JAMES Tom 8,117.077317454 
+10 HURDLE Alice Claire 6,469.305748365 
+10 HUGHES Glenda 0.000000000 
+10 KAY Tom 0.000000000 
+10 KELYNACK Mark 0.000000000 
+10 MCFADGEN Belinda 0.000000000 
+10 PEACH Henry 0.000000000 
+11 FREE Sarah 8,721.365009825 
+11 PONTER Daran 8,667.525562652 
+11 JAMES Tom 8,617.355867902 
+11 SAW Yadana 8,551.632458237 
+11 WOOLF Simon 8,489.383039935 
+11 HURDLE Alice Claire 6,760.617219321 
+11 HUGHES Glenda 0.000000000 
+11 KAY Tom 0.000000000 
+11 KELYNACK Mark 0.000000000 
+11 MCFADGEN Belinda 0.000000000 
+11 PEACH Henry 0.000000000 
+ 
+Calculator commentary from last iteration... 
+ 
+WOOLF, elected at iteration 1, reason: Candidate received 9415.000000000 votes and quota was 
+8935.333333334 
+KELYNACK, excluded at iteration 1, reason: Candidate received the lowest vote count 961.000000000, less than 
+the second lowest by more than total surplus (479.666666666) 
+PONTER, elected at iteration 2, reason: Candidate received 9012.551247700 votes and quota was 
+8890.898985172 
+MCFADGEN, excluded at iteration 2, reason: Candidate received the lowest vote count 2539.792281690, less than 
+the second lowest by more than total surplus (314.138870386) 
+PEACH, excluded at iteration 4, reason: Candidate received the lowest vote count 3189.295245911, less than the 
+second lowest by more than total surplus (97.645668444) 
+SAW, elected at iteration 5, reason: Candidate received 9295.064759727 votes and quota was 8797.641652065  
+KAY, excluded at iteration 7, reason: Candidate received the lowest vote count 4101.160965463, less than the 
+second lowest by more than total surplus (101.575746391) 
+HUGHES, excluded at iteration 9, reason: Candidate received the lowest vote count 4582.316617907, less than 
+the second lowest by more than total surplus (732.792260700) 
+FREE, elected at iteration 11, reason: Candidate received 8721.365009825 votes and quota was 8301.313192979  
+JAMES, elected at iteration 11, reason: Candidate received 8617.355867902 votes and quota was 
+8301.313192979 
+HURDLE, excluded at iteration 11, reason: All available seats were filled  
+ 
+ 
+Wairarapa Regional Constituency 
+ 
+Result type: Progress 
+Number of vacancies: 1 
+Quota at first iteration: 6,388. 
+ 
+CANDIDATE STATUS ITER VOTES NTV QUOTA KEEP 
+STAPLES Adrienne elected 1 6,952.000000000 0.000000000 6,388.000000000 1.000000000 
+PLIMMER Alistair excluded 1 5,823.000000000 0.000000000 6,388.000000000 0.000000000 
+ 
+ITER CANDIDATE VOTES 
+1 STAPLES Adrienne 6,952.000000000 
+1 PLIMMER Alistair 5,823.000000000 
+ 
+Calculator commentary from last iteration... 
+ 
+STAPLES, elected at iteration 1, reason: Candidate received 6952 votes and absolute majority of votes was 6388  
+PLIMMER, excluded at iteration 1, reason: All available seats were filled 
+ 
+ 

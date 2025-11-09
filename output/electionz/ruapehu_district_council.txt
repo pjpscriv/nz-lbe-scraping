@@ -1,0 +1,883 @@
+ 
+ 
+Ruapehu District Council 
+ 
+2025 Triennial Elections 
+ 
+PROGRESS RESULT 
+ 
+The progress result for the Ruapehu District Council elections held on Saturday 11th October is as follows.  
+ 
+This result is based upon the counting of approximately 85% of the returned voting papers.  The progress 
+result does not include some special votes and voting papers returned today that are still in transit to the 
+processing centre.  The outcome of these elections may change once all voting papers have been counted. 
+ 
+Mayoralty  
+  
+KIRTON Weston Mervyn  elected 
+ 
+NEESON Lyn  excluded 
+LETHBORG Grant  excluded 
+HADLEY-CHASE Fiona Kahukura  excluded 
+ 
+The final absolute majority of votes (final quota) as determined at the last iteration was 1,856.  There were 9 
+informal votes and 35 blank votes. 
+ 
+ 
+Ruapehu General Ward (6 vacancies) 
+  
+PEPPER Luke  elected 
+NOTTAGE Rabbit  elected 
+GRAM Robyn  elected 
+HOETA Viv  elected 
+CHAPMAN John (IT TAKES A TEAM) elected 
+RALPH Brenda  elected 
+ 
+ZIMMER Peter  excluded 
+BAKER Rodger (Vibrant Ruapehu) excluded 
+STOCKBRIDGE Sophie (Clear budgets. Honest leadership.) excluded 
+GRIFFIN-CHAPPEL Gary  excluded 
+ADAMS Elise Te Hau Whakaheke  excluded 
+WESSELS Nicoleen (Independent) excluded 
+KINGSTON Rhonda  excluded 
+REED Elaine (For the less able) excluded 
+ 
+The final absolute majority of votes (final quota) as determined at the last iteration was 389.1.  There were 38 
+informal votes and 77 blank votes. 
+ 
+ 
+Ruapehu Māori Ward (3 vacancies) 
+  
+KETU Kuru  elected 
+WILSON Korty  elected 
+IWIKAU Channey Duncan Turoa  elected 
+ 
+HADLEY-CHASE Fiona Kahukura  excluded 
+HEPI Simon  excluded 
+DAVIS Marilyn Ngawini  excluded 
+ 
+The final absolute majority of votes (final quota) as determined at the last iteration was 176.53.  There were 12 
+informal votes and 9 blank votes. 
+ 
+ 
+Ōwhango-National Park Community Board (5 vacancies) 
+  
+ZIMMER Peter  elected 
+WILSON Murray  elected 
+GRAY Gail Tracey  elected 
+MARSTERS Eddie  elected 
+GURR Anthony  elected 
+ 
+VAN WYK Marina  excluded 
+O'NEILL Simon  excluded 
+ 
+The final absolute majority of votes (final quota) as determined at the last iteration was 61.85.  There were 1 
+informal votes and 22 blank votes. 
+ 
+ 
+Waimarino-Waiouru Community Board (5 vacancies) 
+  
+YOUNG Emma  elected 
+HOTTER Luigi  elected 
+HENARE Kay  elected 
+PAKAI Colin  elected 
+ROBINSON Stu  elected 
+ 
+GRIFFIN-CHAPPEL Gary  excluded 
+REID Angel  excluded 
+HANSEN Edna  excluded 
+FINDON Jonathan  excluded 
+ARCHER Jesse  excluded 
+ 
+The final absolute majority of votes (final quota) as determined at the last iteration was 186.58.  There were 11 
+informal votes and 33 blank votes. 
+ 
+ 
+Taumarunui-Ōhura Community Board (5 vacancies) 
+  
+STOCKBRIDGE Sophie (Your community voice) elected 
+DRYDEN John  elected 
+PORTLAND Brian  elected 
+JEFFRIES Molly (Independent) elected 
+WANAKORE Oriwia (Voice for our Rangatahi/Youth) elected 
+ 
+HADLEY-CHASE Fiona Kahukura  excluded 
+FULLER Martin (Working in your interest) excluded 
+KINGSTON Rhonda  excluded 
+ 
+The final absolute majority of votes (final quota) as determined at the last iteration was 307.64.  There were 30 
+informal votes and 169 blank votes. 
+ 
+ 
+Māori Ward Poll - Ruapehu DC (1 vacancy) Votes Received 
+ 
+I VOTE TO KEEP THE MĀORI WARD 1,861 
+ 
+I VOTE TO REMOVE THE MĀORI WARD 1,800 
+ 
+INFORMAL  2 
+BLANK VOTING PAPERS  191 
+ 
+The voter return was 46.19%, being 3,854 voting papers, excluding voting papers in transit to the processing centre 
+and special votes. 
+ 
+Warwick Lampp 
+Electoral Officer 
+Ruapehu District Council 
+11 October 2025 
+ 
+Ruapehu District Council 
+2025 Triennial Elections 
+ 
+Mayoralty 
+ 
+Result type: Progress 
+Number of vacancies: 1 
+Quota at first iteration: 1,905. 
+ 
+Legend... 
+ 
+ITER The iteration number at which a candidate is elected or rejected 
+VOTES The votes received by the candidate at the point of election or exclusion 
+QUOTA The quota or the absolute majority determined at the iteration 
+NTV The number of non-transferable votes determined at the iteration 
+KEEP The candidate's final keep value determined at the last iteration 
+SURPLUS The number of transferable votes at the iteration 
+ 
+ 
+CANDIDATE STATUS ITER VOTES NTV QUOTA KEEP 
+KIRTON Weston Mervyn elected 2 1,884.000000000 99.000000000 1,856.000000000 1.000000000 
+NEESON Lyn excluded 2 931.000000000 99.000000000 1,856.000000000 0.000000000 
+LETHBORG Grant excluded 2 896.000000000 99.000000000 1,856.000000000 0.000000000 
+HADLEY-CHASE Fiona Kahukura excluded 1 345.000000000 0.000000000 1,905.000000000 0.000000000 
+ 
+ITER CANDIDATE VOTES 
+1 KIRTON Weston Mervyn 1,804.000000000 
+1 NEESON Lyn 841.000000000 
+1 LETHBORG Grant 820.000000000 
+1 HADLEY-CHASE Fiona Kahukura 345.000000000 
+2 KIRTON Weston Mervyn 1,884.000000000 
+2 NEESON Lyn 931.000000000 
+2 LETHBORG Grant 896.000000000 
+2 HADLEY-CHASE Fiona Kahukura 0.000000000 
+ 
+Calculator commentary from last iteration... 
+ 
+HADLEY-CHASE, excluded at iteration 1, reason: Candidate received the lowest vote count 345  
+KIRTON, elected at iteration 2, reason: Candidate received 1884 votes and absolute majority of votes was 1856  
+LETHBORG, excluded at iteration 2, reason: All available seats were filled  
+NEESON, excluded at iteration 2, reason: All available seats were filled  
+ 
+ 
+Ruapehu General Ward 
+ 
+Result type: Progress 
+Number of vacancies: 6 
+Quota at first iteration: 426.142857143 
+ 
+CANDIDATE STATUS ITER VOTES NTV QUOTA KEEP 
+PEPPER Luke elected 1 746.000000000 0.000000000 426.142857143 0.416729528 
+NOTTAGE Rabbit elected 1 429.000000000 0.000000000 426.142857143 0.638778728 
+GRAM Robyn elected 2 468.746099773 26.959135157 422.291552121 0.616841237 
+HOETA Viv elected 9 435.910216615 88.842634850 413.451052165 0.718951798 
+CHAPMAN John elected 16 435.715307378 201.641862771 397.336876748 0.848254054 
+RALPH Brenda elected 19 399.128195245 259.328480680 389.095931332 1.000000000 
+ZIMMER Peter excluded 19 347.452017885 259.328480680 389.095931332 0.000000000 
+BAKER Rodger excluded 15 251.499734455 165.400135919 402.514266298 0.000000000 
+STOCKBRIDGE Sophie excluded 11 197.553088754 100.637414661 411.766083620 0.000000000 
+GRIFFIN-CHAPPEL Gary excluded 8 135.234489361 72.625738693 415.767751616 0.000000000 
+ADAMS Elise Te Hau Whakaheke excluded 7 111.770315265 60.303010646 417.528141337 0.000000000 
+WESSELS Nicoleen excluded 5 93.050060032 46.611395674 419.484086333 0.000000000 
+KINGSTON Rhonda excluded 4 41.320080664 37.108575518 420.841632069 0.000000000 
+REED Elaine excluded 3 21.002409846 34.303620672 421.242339905 0.000000000 
+ 
+ITER CANDIDATE VOTES 
+1 PEPPER Luke 746.000000000 
+1 NOTTAGE Rabbit 429.000000000 
+1 GRAM Robyn 412.000000000 
+1 HOETA Viv 308.000000000 
+1 CHAPMAN John 227.000000000 
+1 RALPH Brenda 148.000000000 
+1 BAKER Rodger 145.000000000 
+1 ZIMMER Peter 132.000000000 
+1 STOCKBRIDGE Sophie 112.000000000 
+1 GRIFFIN-CHAPPEL Gary 108.000000000 
+1 ADAMS Elise Te Hau Whakaheke 98.000000000 
+1 WESSELS Nicoleen 67.000000000 
+1 KINGSTON Rhonda 33.000000000 
+1 REED Elaine 18.000000000 
+2 GRAM Robyn 468.746099773 
+2 NOTTAGE Rabbit 448.715947665 
+2 PEPPER Luke 426.317861582 
+2 HOETA Viv 331.190028562 
+2 CHAPMAN John 256.408019239 
+2 RALPH Brenda 190.151993637 
+2 BAKER Rodger 167.126658383 
+2 ZIMMER Peter 158.771697186 
+2 STOCKBRIDGE Sophie 143.809334399 
+2 GRIFFIN-CHAPPEL Gary 116.916825509 
+2 ADAMS Elise Te Hau Whakaheke 105.757692704 
+2 WESSELS Nicoleen 85.452032513 
+2 KINGSTON Rhonda 37.330444859 
+2 REED Elaine 19.346228832 
+3 PEPPER Luke 428.613588461 
+3 NOTTAGE Rabbit 424.894466118 
+3 GRAM Robyn 424.119989779 
+3 HOETA Viv 341.906863625 
+3 CHAPMAN John 262.650414708 
+3 RALPH Brenda 205.928934559 
+3 BAKER Rodger 171.365567337 
+3 ZIMMER Peter 163.958326837 
+3 STOCKBRIDGE Sophie 148.570818329 
+3 GRIFFIN-CHAPPEL Gary 121.095507712 
+3 ADAMS Elise Te Hau Whakaheke 107.653189322 
+3 WESSELS Nicoleen 87.851561544 
+3 KINGSTON Rhonda 39.084741151 
+3 REED Elaine 21.002409846 
+4 PEPPER Luke 423.452090237 
+4 NOTTAGE Rabbit 422.801362873 
+4 GRAM Robyn 422.563137439 
+4 HOETA Viv 345.863284954 
+4 CHAPMAN John 266.893957113 
+4 RALPH Brenda 209.770620109 
+4 BAKER Rodger 172.295002680 
+4 ZIMMER Peter 166.627775510 
+4 STOCKBRIDGE Sophie 152.877630427 
+4 GRIFFIN-CHAPPEL Gary 122.219345361 
+4 ADAMS Elise Te Hau Whakaheke 107.971981604 
+4 WESSELS Nicoleen 91.235155511 
+4 KINGSTON Rhonda 41.320080664 
+4 REED Elaine 0.000000000 
+5 GRAM Robyn 426.494230873 
+5 PEPPER Luke 423.009496416 
+5 NOTTAGE Rabbit 422.634572299 
+5 HOETA Viv 352.257632127 
+5 CHAPMAN John 270.895329745 
+5 RALPH Brenda 212.137325265 
+5 BAKER Rodger 174.947602397 
+5 ZIMMER Peter 168.825235520 
+5 STOCKBRIDGE Sophie 157.593248323 
+5 GRIFFIN-CHAPPEL Gary 124.849343577 
+5 ADAMS Elise Te Hau Whakaheke 109.694527752 
+5 WESSELS Nicoleen 93.050060032 
+5 KINGSTON Rhonda 0.000000000 
+5 REED Elaine 0.000000000 
+6 GRAM Robyn 434.940348166 
+6 NOTTAGE Rabbit 424.889485852 
+6 PEPPER Luke 424.556235537 
+6 HOETA Viv 362.044561135 
+6 CHAPMAN John 276.709259661 
+6 RALPH Brenda 223.151571975 
+6 ZIMMER Peter 189.828736988 
+6 BAKER Rodger 182.968571719 
+6 STOCKBRIDGE Sophie 166.615190469 
+6 GRIFFIN-CHAPPEL Gary 129.429860562 
+6 ADAMS Elise Te Hau Whakaheke 110.862809364 
+6 KINGSTON Rhonda 0.000000000 
+6 REED Elaine 0.000000000 
+6 WESSELS Nicoleen 0.000000000 
+7 PEPPER Luke 420.122689839 
+7 NOTTAGE Rabbit 419.330490524 
+7 GRAM Robyn 419.299578399 
+7 HOETA Viv 365.767709835 
+7 CHAPMAN John 279.281004167 
+7 RALPH Brenda 229.892976422 
+7 ZIMMER Peter 192.470728430 
+7 BAKER Rodger 184.769161963 
+7 STOCKBRIDGE Sophie 169.089271916 
+7 GRIFFIN-CHAPPEL Gary 130.903062594 
+7 ADAMS Elise Te Hau Whakaheke 111.770315265 
+7 KINGSTON Rhonda 0.000000000 
+7 REED Elaine 0.000000000 
+7 WESSELS Nicoleen 0.000000000 
+8 GRAM Robyn 434.644454592 
+8 PEPPER Luke 424.424813730 
+8 NOTTAGE Rabbit 422.004785405 
+8 HOETA Viv 399.052358058 
+8 CHAPMAN John 288.057734515 
+8 RALPH Brenda 239.211244998 
+8 ZIMMER Peter 201.220431090 
+8 BAKER Rodger 191.755658178 
+8 STOCKBRIDGE Sophie 174.768291380 
+8 GRIFFIN-CHAPPEL Gary 135.234489361 
+8 ADAMS Elise Te Hau Whakaheke 0.000000000 
+8 KINGSTON Rhonda 0.000000000 
+8 REED Elaine 0.000000000 
+8 WESSELS Nicoleen 0.000000000 
+9 HOETA Viv 435.910216615 
+9 NOTTAGE Rabbit 430.326470013 
+9 PEPPER Luke 427.729957707 
+9 GRAM Robyn 422.176599443 
+9 CHAPMAN John 305.847868489 
+9 RALPH Brenda 256.462000025 
+9 BAKER Rodger 216.553274174 
+9 ZIMMER Peter 209.230799913 
+9 STOCKBRIDGE Sophie 189.920178771 
+9 ADAMS Elise Te Hau Whakaheke 0.000000000 
+9 GRIFFIN-CHAPPEL Gary 0.000000000 
+9 KINGSTON Rhonda 0.000000000 
+9 REED Elaine 0.000000000 
+9 WESSELS Nicoleen 0.000000000 
+10 NOTTAGE Rabbit 423.894667581 
+10 HOETA Viv 420.785581056 
+10 GRAM Robyn 417.689653959 
+10 PEPPER Luke 416.706047138 
+10 CHAPMAN John 312.632054533 
+10 RALPH Brenda 264.376976104 
+10 BAKER Rodger 221.034639735 
+10 ZIMMER Peter 214.069800038 
+10 STOCKBRIDGE Sophie 195.171343978 
+10 ADAMS Elise Te Hau Whakaheke 0.000000000 
+10 GRIFFIN-CHAPPEL Gary 0.000000000 
+10 KINGSTON Rhonda 0.000000000 
+10 REED Elaine 0.000000000 
+10 WESSELS Nicoleen 0.000000000 
+11 HOETA Viv 416.707715999 
+11 NOTTAGE Rabbit 416.161880886 
+11 PEPPER Luke 414.097396529 
+11 GRAM Robyn 414.044224917 
+11 CHAPMAN John 315.935366538 
+11 RALPH Brenda 268.199018399 
+11 BAKER Rodger 223.233394564 
+11 ZIMMER Peter 216.430498753 
+11 STOCKBRIDGE Sophie 197.553088754 
+11 ADAMS Elise Te Hau Whakaheke 0.000000000 
+11 GRIFFIN-CHAPPEL Gary 0.000000000 
+11 KINGSTON Rhonda 0.000000000 
+11 REED Elaine 0.000000000 
+11 WESSELS Nicoleen 0.000000000 
+12 GRAM Robyn 437.107204610 
+12 HOETA Viv 426.142048738 
+12 NOTTAGE Rabbit 425.442935445 
+12 PEPPER Luke 424.636508981 
+12 CHAPMAN John 339.640602285 
+12 RALPH Brenda 300.593484967 
+12 ZIMMER Peter 248.413697961 
+12 BAKER Rodger 238.892209529 
+12 ADAMS Elise Te Hau Whakaheke 0.000000000 
+12 GRIFFIN-CHAPPEL Gary 0.000000000 
+12 KINGSTON Rhonda 0.000000000 
+12 REED Elaine 0.000000000 
+12 STOCKBRIDGE Sophie 0.000000000 
+12 WESSELS Nicoleen 0.000000000 
+13 NOTTAGE Rabbit 416.241227437 
+13 HOETA Viv 415.665081104 
+13 PEPPER Luke 411.295312368 
+13 GRAM Robyn 410.746471385 
+13 CHAPMAN John 350.128531278 
+13 RALPH Brenda 318.261600902 
+13 ZIMMER Peter 257.978275010 
+13 BAKER Rodger 246.544642605 
+13 ADAMS Elise Te Hau Whakaheke 0.000000000 
+13 GRIFFIN-CHAPPEL Gary 0.000000000 
+13 KINGSTON Rhonda 0.000000000 
+13 REED Elaine 0.000000000 
+13 STOCKBRIDGE Sophie 0.000000000 
+13 WESSELS Nicoleen 0.000000000 
+14 NOTTAGE Rabbit 408.812712174 
+14 HOETA Viv 408.489556446 
+14 GRAM Robyn 406.228025025 
+14 PEPPER Luke 405.989714809 
+14 CHAPMAN John 354.926464361 
+14 RALPH Brenda 324.198214697 
+14 ZIMMER Peter 261.969855835 
+14 BAKER Rodger 249.938336664 
+14 ADAMS Elise Te Hau Whakaheke 0.000000000 
+14 GRIFFIN-CHAPPEL Gary 0.000000000 
+14 KINGSTON Rhonda 0.000000000 
+14 REED Elaine 0.000000000 
+14 STOCKBRIDGE Sophie 0.000000000 
+14 WESSELS Nicoleen 0.000000000 
+15 NOTTAGE Rabbit 405.196239987 
+15 HOETA Viv 405.057289003 
+15 GRAM Robyn 403.996227338 
+15 PEPPER Luke 403.952370732 
+15 CHAPMAN John 357.155573482 
+15 RALPH Brenda 326.931314257 
+15 ZIMMER Peter 263.811114827 
+15 BAKER Rodger 251.499734455 
+15 ADAMS Elise Te Hau Whakaheke 0.000000000 
+15 GRIFFIN-CHAPPEL Gary 0.000000000 
+15 KINGSTON Rhonda 0.000000000 
+15 REED Elaine 0.000000000 
+15 STOCKBRIDGE Sophie 0.000000000 
+15 WESSELS Nicoleen 0.000000000 
+16 CHAPMAN John 435.715307378 
+16 NOTTAGE Rabbit 426.169483396 
+16 HOETA Viv 426.117953555 
+16 GRAM Robyn 420.808873303 
+16 PEPPER Luke 417.407434260 
+16 RALPH Brenda 347.359905691 
+16 ZIMMER Peter 307.779179646 
+16 ADAMS Elise Te Hau Whakaheke 0.000000000 
+16 BAKER Rodger 0.000000000 
+16 GRIFFIN-CHAPPEL Gary 0.000000000 
+16 KINGSTON Rhonda 0.000000000 
+16 REED Elaine 0.000000000 
+16 STOCKBRIDGE Sophie 0.000000000 
+16 WESSELS Nicoleen 0.000000000 
+17 NOTTAGE Rabbit 412.727549031 
+17 HOETA Viv 412.651331864 
+17 CHAPMAN John 410.793008621 
+17 GRAM Robyn 409.271947538 
+17 PEPPER Luke 407.647127999 
+17 RALPH Brenda 372.851449610 
+17 ZIMMER Peter 327.270910422 
+17 ADAMS Elise Te Hau Whakaheke 0.000000000 
+17 BAKER Rodger 0.000000000 
+17 GRIFFIN-CHAPPEL Gary 0.000000000 
+17 KINGSTON Rhonda 0.000000000 
+17 REED Elaine 0.000000000 
+17 STOCKBRIDGE Sophie 0.000000000 
+17 WESSELS Nicoleen 0.000000000 
+18 NOTTAGE Rabbit 402.407055823 
+18 HOETA Viv 402.321875622 
+18 CHAPMAN John 402.175112897 
+18 GRAM Robyn 400.008208576 
+18 PEPPER Luke 399.296516253 
+18 RALPH Brenda 389.128358605 
+18 ZIMMER Peter 339.707015203 
+18 ADAMS Elise Te Hau Whakaheke 0.000000000 
+18 BAKER Rodger 0.000000000 
+18 GRIFFIN-CHAPPEL Gary 0.000000000 
+18 KINGSTON Rhonda 0.000000000 
+18 REED Elaine 0.000000000 
+18 STOCKBRIDGE Sophie 0.000000000 
+18 WESSELS Nicoleen 0.000000000 
+19 RALPH Brenda 399.128195245 
+19 NOTTAGE Rabbit 396.054349352 
+19 HOETA Viv 396.011792065 
+19 CHAPMAN John 395.890494231 
+19 GRAM Robyn 394.792695768 
+19 PEPPER Luke 394.341974774 
+19 ZIMMER Peter 347.452017885 
+19 ADAMS Elise Te Hau Whakaheke 0.000000000 
+19 BAKER Rodger 0.000000000 
+19 GRIFFIN-CHAPPEL Gary 0.000000000 
+19 KINGSTON Rhonda 0.000000000 
+19 REED Elaine 0.000000000 
+19 STOCKBRIDGE Sophie 0.000000000 
+19 WESSELS Nicoleen 0.000000000 
+ 
+Calculator commentary from last iteration... 
+ 
+PEPPER, elected at iteration 1, reason: Candidate received 746.000000000 votes and quota was 426.142857143  
+NOTTAGE, elected at iteration 1, reason: Candidate received 429.000000000 votes and quota was 
+426.142857143 
+GRAM, elected at iteration 2, reason: Candidate received 468.746099773 votes and quota was 422.291552121  
+REED, excluded at iteration 3, reason: Candidate received the lowest vote count 21.002409846, less than the 
+second lowest by more than total surplus (13.901024643) 
+KINGSTON, excluded at iteration 4, reason: Candidate received the lowest vote count 41.320080664, less than the 
+second lowest by more than total surplus (6.291694342) 
+WESSELS, excluded at iteration 5, reason: Candidate received the lowest vote count 93.050060032, less than the 
+second lowest by more than total surplus (13.686040589) 
+ADAMS, excluded at iteration 7, reason: Candidate received the lowest vote count 111.770315265, less than the 
+second lowest by more than total surplus (6.168334751) 
+GRIFFIN-CHAPPEL, excluded at iteration 8, reason: Candidate received the lowest vote count 135.234489361, 
+less than the second lowest by more than total surplus (33.770798879)  
+HOETA, elected at iteration 9, reason: Candidate received 435.910216615 votes and quota was 413.451052165  
+STOCKBRIDGE, excluded at iteration 11, reason: Candidate received the lowest vote count 197.553088754, less 
+than the second lowest by more than total surplus (13.946883851) 
+BAKER, excluded at iteration 15, reason: Candidate received the lowest vote count 251.499734455, less than the 
+second lowest by more than total surplus (8.145061868) 
+CHAPMAN, elected at iteration 16, reason: Candidate received 435.715307378 votes and quota was 
+397.336876748 
+RALPH, elected at iteration 19, reason: Candidate received 399.128195245 votes and quota was 389.095931332  
+ZIMMER, excluded at iteration 19, reason: All available seats were filled  
+ 
+ 
+Ruapehu Māori Ward 
+ 
+Result type: Progress 
+Number of vacancies: 3 
+Quota at first iteration: 183.750000001 
+ 
+CANDIDATE STATUS ITER VOTES NTV QUOTA KEEP 
+KETU Kuru elected 1 233.000000000 0.000000000 183.750000001 0.740699579 
+WILSON Korty elected 4 179.891729049 28.890617682 176.527345580 1.000000000 
+IWIKAU Channey Duncan Turoa elected 4 177.560247994 28.890617682 176.527345580 1.000000000 
+HADLEY-CHASE Fiona Kahukura excluded 4 143.483621892 28.890617682 176.527345580 0.000000000 
+HEPI Simon excluded 3 93.115817634 12.077211756 180.730697062 0.000000000 
+DAVIS Marilyn Ngawini excluded 2 42.690987120 5.284334750 182.428916313 0.000000000 
+ 
+ITER CANDIDATE VOTES 
+1 KETU Kuru 233.000000000 
+1 WILSON Korty 141.000000000 
+1 IWIKAU Channey Duncan Turoa 127.000000000 
+1 HADLEY-CHASE Fiona Kahukura 109.000000000 
+1 HEPI Simon 84.000000000 
+1 DAVIS Marilyn Ngawini 41.000000000 
+2 KETU Kuru 183.750000130 
+2 WILSON Korty 149.243562210 
+2 IWIKAU Channey Duncan Turoa 144.755364760 
+2 HADLEY-CHASE Fiona Kahukura 117.243562210 
+2 HEPI Simon 92.032188820 
+2 DAVIS Marilyn Ngawini 42.690987120 
+3 KETU Kuru 191.041440412 
+3 WILSON Korty 165.983990742 
+3 IWIKAU Channey Duncan Turoa 148.099808376 
+3 HADLEY-CHASE Fiona Kahukura 124.681731080 
+3 HEPI Simon 93.115817634 
+3 DAVIS Marilyn Ngawini 0.000000000 
+4 KETU Kuru 205.173783383 
+4 WILSON Korty 179.891729049 
+4 IWIKAU Channey Duncan Turoa 177.560247994 
+4 HADLEY-CHASE Fiona Kahukura 143.483621892 
+4 DAVIS Marilyn Ngawini 0.000000000 
+4 HEPI Simon 0.000000000 
+ 
+Calculator commentary from last iteration... 
+ 
+KETU, elected at iteration 1, reason: Candidate received 233.000000000 votes and quota was 183.750000001  
+DAVIS, excluded at iteration 2, reason: Candidate received the lowest vote count 42.690987120, less than the 
+second lowest by more than total surplus (1.321083817) 
+HEPI, excluded at iteration 3, reason: Candidate received the lowest vote count 93.115817634, less than the 
+second lowest by more than total surplus (10.310743350) 
+WILSON, elected at iteration 4, reason: Candidate received 179.891729049 votes and quota was 176.527345580  
+IWIKAU, elected at iteration 4, reason: Candidate received 177.560247994 votes and quota was 176.527345580  
+HADLEY-CHASE, excluded at iteration 4, reason: All available seats were filled  
+ 
+ 
+Ōwhango-National Park Community Board 
+ 
+Result type: Progress 
+Number of vacancies: 5 
+Quota at first iteration: 66.500000001 
+ 
+CANDIDATE STATUS ITER VOTES NTV QUOTA KEEP 
+ZIMMER Peter elected 1 109.000000000 0.000000000 66.500000001 0.495268646 
+WILSON Murray elected 1 86.000000000 0.000000000 66.500000001 0.609038518 
+GRAY Gail Tracey elected 1 80.000000000 0.000000000 66.500000001 0.626067976 
+MARSTERS Eddie elected 4 64.983432417 27.894525620 61.850912397 1.000000000 
+GURR Anthony elected 4 63.969460575 27.894525620 61.850912397 1.000000000 
+VAN WYK Marina excluded 4 42.452507256 27.894525620 61.850912397 0.000000000 
+O'NEILL Simon excluded 3 22.808056746 21.789814496 62.868364251 0.000000000 
+ 
+ITER CANDIDATE VOTES 
+1 ZIMMER Peter 109.000000000 
+1 WILSON Murray 86.000000000 
+1 GRAY Gail Tracey 80.000000000 
+1 GURR Anthony 44.000000000 
+1 MARSTERS Eddie 42.000000000 
+1 VAN WYK Marina 23.000000000 
+1 O'NEILL Simon 15.000000000 
+2 GRAY Gail Tracey 79.337066386 
+2 WILSON Murray 76.162970856 
+2 ZIMMER Peter 73.049419216 
+2 GURR Anthony 51.801600135 
+2 MARSTERS Eddie 50.207027382 
+2 VAN WYK Marina 33.564925551 
+2 O'NEILL Simon 20.619433057 
+3 ZIMMER Peter 67.981157425 
+3 GRAY Gail Tracey 67.466012176 
+3 WILSON Murray 67.202521216 
+3 GURR Anthony 57.306360559 
+3 MARSTERS Eddie 55.723279997 
+3 VAN WYK Marina 38.722797385 
+3 O'NEILL Simon 22.808056746 
+4 GRAY Gail Tracey 67.208208102 
+4 ZIMMER Peter 66.676875417 
+4 WILSON Murray 65.814990613 
+4 MARSTERS Eddie 64.983432417 
+4 GURR Anthony 63.969460575 
+4 VAN WYK Marina 42.452507256 
+4 O'NEILL Simon 0.000000000 
+ 
+Calculator commentary from last iteration... 
+ 
+ZIMMER, elected at iteration 1, reason: Candidate received 109.000000000 votes and quota was 66.500000001  
+WILSON, elected at iteration 1, reason: Candidate received 86.000000000 votes and quota was 66.500000001  
+GRAY, elected at iteration 1, reason: Candidate received 80.000000000 votes and quota was 66.500000001  
+O'NEILL, excluded at iteration 3, reason: Candidate received the lowest vote count 22.808056746, less than the 
+second lowest by more than total surplus (14.044598064) 
+MARSTERS, elected at iteration 4, reason: Candidate received 64.983432417 votes and quota was 61.850912397  
+GURR, elected at iteration 4, reason: Candidate received 63.969460575 votes and quota was 61.850912397  
+VAN WYK, excluded at iteration 4, reason: All available seats were filled  
+ 
+ 
+Waimarino-Waiouru Community Board 
+ 
+Result type: Progress 
+Number of vacancies: 5 
+Quota at first iteration: 200.166666667 
+ 
+CANDIDATE STATUS ITER VOTES NTV QUOTA KEEP 
+YOUNG Emma elected 1 222.000000000 0.000000000 200.166666667 0.620713512 
+HOTTER Luigi elected 2 199.933933920 2.163663656 199.806056058 0.765382613 
+HENARE Kay elected 9 214.783356806 44.533135285 192.744477453 0.801694940 
+PAKAI Colin elected 9 213.522054875 44.533135285 192.744477453 0.794410831 
+ROBINSON Stu elected 14 187.189960562 81.492607215 186.584565465 1.000000000 
+GRIFFIN-CHAPPEL Gary excluded 14 181.369706375 81.492607215 186.584565465 0.000000000 
+REID Angel excluded 8 142.748272110 23.904773367 196.182537773 0.000000000 
+HANSEN Edna excluded 5 103.732684830 12.828285252 198.028619125 0.000000000 
+FINDON Jonathan excluded 3 71.202614692 3.210144796 199.631642535 0.000000000 
+ARCHER Jesse excluded 2 39.688438436 2.163663656 199.806056058 0.000000000 
+ 
+ITER CANDIDATE VOTES 
+1 YOUNG Emma 222.000000000 
+1 HOTTER Luigi 196.000000000 
+1 PAKAI Colin 145.000000000 
+1 HENARE Kay 120.000000000 
+1 ROBINSON Stu 114.000000000 
+1 REID Angel 106.000000000 
+1 GRIFFIN-CHAPPEL Gary 104.000000000 
+1 HANSEN Edna 98.000000000 
+1 FINDON Jonathan 57.000000000 
+1 ARCHER Jesse 39.000000000 
+2 YOUNG Emma 200.166666744 
+2 HOTTER Luigi 199.933933920 
+2 PAKAI Colin 147.065315308 
+2 HENARE Kay 121.573573568 
+2 ROBINSON Stu 118.819069052 
+2 REID Angel 108.065315308 
+2 GRIFFIN-CHAPPEL Gary 106.065315308 
+2 HANSEN Edna 99.278528524 
+2 FINDON Jonathan 58.180180176 
+2 ARCHER Jesse 39.688438436 
+3 HOTTER Luigi 202.968979498 
+3 YOUNG Emma 202.538374848 
+3 PAKAI Colin 152.219035434 
+3 HENARE Kay 121.703053950 
+3 ROBINSON Stu 121.326184304 
+3 GRIFFIN-CHAPPEL Gary 118.318112606 
+3 REID Angel 108.211360234 
+3 HANSEN Edna 99.302139638 
+3 FINDON Jonathan 71.202614692 
+3 ARCHER Jesse 0.000000000 
+4 YOUNG Emma 214.656871385 
+4 HOTTER Luigi 202.450932049 
+4 PAKAI Colin 165.122098756 
+4 GRIFFIN-CHAPPEL Gary 133.776855514 
+4 HENARE Kay 131.239894461 
+4 ROBINSON Stu 129.781683114 
+4 REID Angel 110.804349134 
+4 HANSEN Edna 102.668011472 
+4 ARCHER Jesse 0.000000000 
+4 FINDON Jonathan 0.000000000 
+5 HOTTER Luigi 201.261600583 
+5 YOUNG Emma 199.332244688 
+5 PAKAI Colin 167.286041017 
+5 GRIFFIN-CHAPPEL Gary 136.332345101 
+5 ROBINSON Stu 134.924285412 
+5 HENARE Kay 132.636373478 
+5 REID Angel 112.666139639 
+5 HANSEN Edna 103.732684830 
+5 ARCHER Jesse 0.000000000 
+5 FINDON Jonathan 0.000000000 
+6 YOUNG Emma 208.522763467 
+6 HOTTER Luigi 201.271583916 
+6 PAKAI Colin 177.512980141 
+6 HENARE Kay 166.470302728 
+6 GRIFFIN-CHAPPEL Gary 143.598229239 
+6 ROBINSON Stu 141.576692782 
+6 REID Angel 140.491807929 
+6 ARCHER Jesse 0.000000000 
+6 FINDON Jonathan 0.000000000 
+6 HANSEN Edna 0.000000000 
+7 HOTTER Luigi 198.518671527 
+7 YOUNG Emma 197.542434599 
+7 PAKAI Colin 179.472988440 
+7 HENARE Kay 167.945472505 
+7 GRIFFIN-CHAPPEL Gary 145.854607494 
+7 ROBINSON Stu 145.804870279 
+7 REID Angel 142.364220817 
+7 ARCHER Jesse 0.000000000 
+7 FINDON Jonathan 0.000000000 
+7 HANSEN Edna 0.000000000 
+8 YOUNG Emma 196.710501174 
+8 HOTTER Luigi 196.457374125 
+8 PAKAI Colin 179.954493491 
+8 HENARE Kay 168.180090591 
+8 ROBINSON Stu 146.676359675 
+8 GRIFFIN-CHAPPEL Gary 146.368135467 
+8 REID Angel 142.748272110 
+8 ARCHER Jesse 0.000000000 
+8 FINDON Jonathan 0.000000000 
+8 HANSEN Edna 0.000000000 
+9 HENARE Kay 214.783356806 
+9 PAKAI Colin 213.522054875 
+9 YOUNG Emma 208.109956144 
+9 HOTTER Luigi 205.842676836 
+9 ROBINSON Stu 157.151484639 
+9 GRIFFIN-CHAPPEL Gary 157.057335415 
+9 ARCHER Jesse 0.000000000 
+9 FINDON Jonathan 0.000000000 
+9 HANSEN Edna 0.000000000 
+9 REID Angel 0.000000000 
+10 PAKAI Colin 201.905774466 
+10 YOUNG Emma 201.897854646 
+10 HOTTER Luigi 200.334834500 
+10 HENARE Kay 200.160315790 
+10 ROBINSON Stu 168.876346849 
+10 GRIFFIN-CHAPPEL Gary 167.258476269 
+10 ARCHER Jesse 0.000000000 
+10 FINDON Jonathan 0.000000000 
+10 HANSEN Edna 0.000000000 
+10 REID Angel 0.000000000 
+11 PAKAI Colin 195.203817404 
+11 YOUNG Emma 195.130740692 
+11 HENARE Kay 194.611754116 
+11 HOTTER Luigi 194.380095773 
+11 ROBINSON Stu 177.435956006 
+11 GRIFFIN-CHAPPEL Gary 173.921255782 
+11 ARCHER Jesse 0.000000000 
+11 FINDON Jonathan 0.000000000 
+11 HANSEN Edna 0.000000000 
+11 REID Angel 0.000000000 
+12 PAKAI Colin 191.361212394 
+12 YOUNG Emma 191.302797514 
+12 HENARE Kay 190.946768060 
+12 HOTTER Luigi 190.845143960 
+12 ROBINSON Stu 182.533145102 
+12 GRIFFIN-CHAPPEL Gary 177.838419631 
+12 ARCHER Jesse 0.000000000 
+12 FINDON Jonathan 0.000000000 
+12 HANSEN Edna 0.000000000 
+12 REID Angel 0.000000000 
+13 PAKAI Colin 189.090646437 
+13 YOUNG Emma 189.061839410 
+13 HENARE Kay 188.877305495 
+13 HOTTER Luigi 188.815780515 
+13 ROBINSON Stu 185.499347831 
+13 GRIFFIN-CHAPPEL Gary 180.092216945 
+13 ARCHER Jesse 0.000000000 
+13 FINDON Jonathan 0.000000000 
+13 HANSEN Edna 0.000000000 
+13 REID Angel 0.000000000 
+14 PAKAI Colin 187.811171496 
+14 YOUNG Emma 187.793854275 
+14 HENARE Kay 187.688130671 
+14 HOTTER Luigi 187.654569406 
+14 ROBINSON Stu 187.189960562 
+14 GRIFFIN-CHAPPEL Gary 181.369706375 
+14 ARCHER Jesse 0.000000000 
+14 FINDON Jonathan 0.000000000 
+14 HANSEN Edna 0.000000000 
+14 REID Angel 0.000000000 
+ 
+Calculator commentary from last iteration... 
+ 
+YOUNG, elected at iteration 1, reason: Candidate received 222.000000000 votes and quota was 200.166666667  
+HOTTER, elected at iteration 2, reason: Candidate received 199.933933920 votes and quota was 199.806056058  
+ARCHER, excluded at iteration 2, reason: Candidate received the lowest vote count 39.688438436, less than the 
+second lowest by more than total surplus (0.488488548) 
+FINDON, excluded at iteration 3, reason: Candidate received the lowest vote count 71.202614692, less than the 
+second lowest by more than total surplus (6.244069276) 
+HANSEN, excluded at iteration 5, reason: Candidate received the lowest vote count 103.732684830, less than the 
+second lowest by more than total surplus (4.536607021) 
+REID, excluded at iteration 8, reason: Candidate received the lowest vote count 142.748272110, less than the 
+second lowest by more than total surplus (0.802799753) 
+HENARE, elected at iteration 9, reason: Candidate received 214.783356806 votes and quota was 192.744477453  
+PAKAI, elected at iteration 9, reason: Candidate received 213.522054875 votes and quota was 192.744477453  
+ROBINSON, elected at iteration 14, reason: Candidate received 187.189960562 votes and quota was 
+186.584565465 
+GRIFFIN-CHAPPEL, excluded at iteration 14, reason: All available seats were filled  
+ 
+ 
+Taumarunui-Ōhura Community Board 
+ 
+Result type: Progress 
+Number of vacancies: 5 
+Quota at first iteration: 331.333333334 
+ 
+CANDIDATE STATUS ITER VOTES NTV QUOTA KEEP 
+STOCKBRIDGE Sophie elected 1 364.000000000 0.000000000 331.333333334 0.661865400 
+DRYDEN John elected 4 370.895878740 52.413682120 322.597719647 0.741399348 
+PORTLAND Brian elected 4 346.902730190 52.413682120 322.597719647 0.771975195 
+JEFFRIES Molly elected 5 335.807568845 81.770482048 317.704919659 0.858540389 
+WANAKORE Oriwia elected 9 307.957377255 142.151092788 307.641484536 1.000000000 
+HADLEY-CHASE Fiona Kahukura excluded 9 285.849458971 142.151092788 307.641484536 0.000000000 
+FULLER Martin excluded 3 246.323667062 21.364061828 327.772656363 0.000000000 
+KINGSTON Rhonda excluded 1 79.000000000 0.000000000 331.333333334 0.000000000 
+ 
+ITER CANDIDATE VOTES 
+1 STOCKBRIDGE Sophie 364.000000000 
+1 DRYDEN John 294.000000000 
+1 PORTLAND Brian 266.000000000 
+1 JEFFRIES Molly 259.000000000 
+1 WANAKORE Oriwia 254.000000000 
+1 HADLEY-CHASE Fiona Kahukura 240.000000000 
+1 FULLER Martin 232.000000000 
+1 KINGSTON Rhonda 79.000000000 
+2 STOCKBRIDGE Sophie 344.076923358 
+2 DRYDEN John 306.474358929 
+2 PORTLAND Brian 290.935897395 
+2 JEFFRIES Molly 274.474358929 
+2 WANAKORE Oriwia 263.499999971 
+2 HADLEY-CHASE Fiona Kahukura 246.423076903 
+2 FULLER Martin 244.961538437 
+2 KINGSTON Rhonda 0.000000000 
+3 STOCKBRIDGE Sophie 328.474359108 
+3 DRYDEN John 308.992233054 
+3 PORTLAND Brian 293.206111770 
+3 JEFFRIES Molly 276.992233054 
+3 WANAKORE Oriwia 265.109788346 
+3 HADLEY-CHASE Fiona Kahukura 247.537545778 
+3 FULLER Martin 246.323667062 
+3 KINGSTON Rhonda 0.000000000 
+4 DRYDEN John 370.895878740 
+4 STOCKBRIDGE Sophie 361.590470310 
+4 PORTLAND Brian 346.902730190 
+4 JEFFRIES Molly 316.364372460 
+4 WANAKORE Oriwia 279.713692510 
+4 HADLEY-CHASE Fiona Kahukura 260.119173670 
+4 FULLER Martin 0.000000000 
+4 KINGSTON Rhonda 0.000000000 
+5 PORTLAND Brian 343.857703341 
+5 DRYDEN John 335.812590433 
+5 JEFFRIES Molly 335.807568845 
+5 STOCKBRIDGE Sophie 334.861549125 
+5 WANAKORE Oriwia 287.205130136 
+5 HADLEY-CHASE Fiona Kahukura 268.684976072 
+5 FULLER Martin 0.000000000 
+5 KINGSTON Rhonda 0.000000000 
+6 DRYDEN John 329.338988857 
+6 STOCKBRIDGE Sophie 329.007104481 
+6 PORTLAND Brian 328.665169455 
+6 JEFFRIES Molly 327.542498373 
+6 WANAKORE Oriwia 294.704899510 
+6 HADLEY-CHASE Fiona Kahukura 274.997002748 
+6 FULLER Martin 0.000000000 
+6 KINGSTON Rhonda 0.000000000 
+7 PORTLAND Brian 322.703680414 
+7 STOCKBRIDGE Sophie 321.623171126 
+7 DRYDEN John 321.575418484 
+7 JEFFRIES Molly 321.375604331 
+7 WANAKORE Oriwia 300.462407722 
+7 HADLEY-CHASE Fiona Kahukura 279.783504420 
+7 FULLER Martin 0.000000000 
+7 KINGSTON Rhonda 0.000000000 
+8 PORTLAND Brian 317.127934600 
+8 STOCKBRIDGE Sophie 316.707464653 
+8 DRYDEN John 316.704873978 
+8 JEFFRIES Molly 316.365306809 
+8 WANAKORE Oriwia 304.795539242 
+8 HADLEY-CHASE Fiona Kahukura 283.301238982 
+8 FULLER Martin 0.000000000 
+8 KINGSTON Rhonda 0.000000000 
+9 PORTLAND Brian 313.328025443 
+9 STOCKBRIDGE Sophie 312.971609704 
+9 DRYDEN John 312.943551855 
+9 JEFFRIES Molly 312.798883984 
+9 WANAKORE Oriwia 307.957377255 
+9 HADLEY-CHASE Fiona Kahukura 285.849458971 
+9 FULLER Martin 0.000000000 
+9 KINGSTON Rhonda 0.000000000 
+ 
+Calculator commentary from last iteration... 
+ 
+STOCKBRIDGE, elected at iteration 1, reason: Candidate received 364.000000000 votes and quota was 
+331.333333334 
+KINGSTON, excluded at iteration 1, reason: Candidate received the lowest vote count 79.000000000, less than the 
+second lowest by more than total surplus (32.666666666) 
+FULLER, excluded at iteration 3, reason: Candidate received the lowest vote count 246.323667062, less than the 
+second lowest by more than total surplus (0.701702745) 
+DRYDEN, elected at iteration 4, reason: Candidate received 370.895878740 votes and quota was 322.597719647  
+PORTLAND, elected at iteration 4, reason: Candidate received 346.902730190 votes and quota was 
+322.597719647 
+JEFFRIES, elected at iteration 5, reason: Candidate received 335.807568845 votes and quota was 317.704919659  
+WANAKORE, elected at iteration 9, reason: Candidate received 307.957377255 votes and quota was 
+307.641484536 
+HADLEY-CHASE, excluded at iteration 9, reason: All available seats were filled  
+ 
+ 

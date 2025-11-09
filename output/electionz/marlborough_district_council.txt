@@ -1,0 +1,580 @@
+ 
+ 
+Marlborough District Council 
+ 
+2025 Triennial Elections 
+ 
+PROGRESS RESULT 
+ 
+The progress result for the Marlborough District Council elections held on Saturday 11th October is as follows.  
+ 
+This result is based upon the counting of approximately 85% of the returned voting papers.  The progress 
+result does not include some special votes and voting papers returned today that are still in transit to the 
+processing centre.  The outcome of these elections may change once all voting papers have been counted. 
+ 
+Mayoralty  
+  
+TAYLOR Nadine  elected 
+ 
+BROWN Shaun (Money Free Party New Zealand) excluded 
+FRUEAN Ni  excluded 
+ 
+The final absolute majority of votes (final quota) as determined at the last iteration was 6,472.  There were 15 
+informal votes and 624 blank votes. 
+ 
+ 
+Marlborough Sounds Ward (3 vacancies) 
+  
+FAULLS Barbara  elected 
+INNES Raylene  elected 
+TAYLOR Malcolm (ACT Local: Real Change. Lower Rates.) elected 
+ 
+FULLER Scott (Independent) excluded 
+O'CONNELL Anteisha  excluded 
+BILLINGTON Greg  excluded 
+ 
+The final absolute majority of votes (final quota) as determined at the last iteration was 607.42.  There were 42 
+informal votes and 34 blank votes. 
+ 
+ 
+Wairau-Awatere Ward (3 vacancies) 
+  
+As the number of nominations received did not exceed the number of vacancies, Scott ADAMS, Sally 
+ARBUCKLE and Gerald HOPE are elected unopposed. 
+ 
+ 
+ 
+Blenheim Ward (7 vacancies) 
+  
+CROAD David  elected 
+DAWSON Cyril  elected 
+DAWSON Brian  elected 
+DALLIESSI Deborah  elected 
+SOWMAN Thelma  elected 
+HYNDMAN John (ACT Local: Real Change. Lower Rates.) elected 
+STACE Benjamin  elected 
+ 
+COOPER Tamsin  excluded 
+BELL Cathie  excluded 
+PAYNE Aimee  excluded 
+WATSON Bob  excluded 
+NYAJENA Nyara  excluded 
+LUNDT Buks  excluded 
+PRASAD Vish  excluded 
+FRUEAN Ni  excluded 
+GREENSLADE Dominique (Independent) excluded 
+ 
+The final absolute majority of votes (final quota) as determined at the last iteration was 852.41.  There were 134 
+informal votes and 67 blank votes. 
+ 
+ 
+Marlborough Maori Ward (1 vacancy) 
+  
+As the number of nominations received did not exceed the number of vacancies, Allanah BURGESS is 
+elected unopposed. 
+ 
+ 
+Māori Ward Poll - Marlborough DC (1 vacancy) Votes Received 
+ 
+I VOTE TO REMOVE THE MĀORI WARD 7,251 
+ 
+I VOTE TO KEEP THE MĀORI WARD 5,044 
+ 
+INFORMAL  0 
+BLANK VOTING PAPERS 
+ 
+The voter return was 39.02%, being 13,583 voting papers, excluding voting papers in transit to the processing 
+centre and special votes. 
+ 
+Dean Heiford 
+Electoral Officer 
+Marlborough District Council 
+11 October 2025 
+ 
+Marlborough District Council 
+2025 Triennial Elections 
+ 
+Mayoralty 
+ 
+Result type: Progress 
+Number of vacancies: 1 
+Quota at first iteration: 6,472. 
+ 
+Legend... 
+ 
+ITER The iteration number at which a candidate is elected or rejected 
+VOTES The votes received by the candidate at the point of election or exclusion 
+QUOTA The quota or the absolute majority determined at the iteration 
+NTV The number of non-transferable votes determined at the iteration 
+KEEP The candidate's final keep value determined at the last iteration 
+SURPLUS The number of transferable votes at the iteration 
+ 
+ 
+CANDIDATE STATUS ITER VOTES NTV QUOTA KEEP 
+TAYLOR Nadine elected 1 11,829.000000000 0.000000000 6,472.000000000 1.000000000 
+BROWN Shaun excluded 1 735.000000000 0.000000000 6,472.000000000 0.000000000 
+FRUEAN Ni excluded 1 380.000000000 0.000000000 6,472.000000000 0.000000000 
+ 
+ITER CANDIDATE VOTES 
+1 TAYLOR Nadine 11,829.000000000 
+1 BROWN Shaun 735.000000000 
+1 FRUEAN Ni 380.000000000 
+ 
+Calculator commentary from last iteration... 
+ 
+TAYLOR, elected at iteration 1, reason: Candidate received 11829 votes and absolute majority of votes was 6472  
+FRUEAN, excluded at iteration 1, reason: All available seats were filled 
+BROWN, excluded at iteration 1, reason: All available seats were filled 
+ 
+ 
+Marlborough Sounds Ward 
+ 
+Result type: Progress 
+Number of vacancies: 3 
+Quota at first iteration: 638.250000001 
+ 
+CANDIDATE STATUS ITER VOTES NTV QUOTA KEEP 
+FAULLS Barbara elected 1 1,097.000000000 0.000000000 638.250000001 0.547648148 
+INNES Raylene elected 5 676.026259368 123.305129652 607.423717588 1.000000000 
+TAYLOR Malcolm elected 5 653.568111128 123.305129652 607.423717588 1.000000000 
+FULLER Scott excluded 5 431.422111144 123.305129652 607.423717588 0.000000000 
+O'CONNELL Anteisha excluded 4 348.280266290 53.533856030 624.866535993 0.000000000 
+BILLINGTON Greg excluded 2 172.454876880 37.218550529 628.945362368 0.000000000 
+ 
+ITER CANDIDATE VOTES 
+1 FAULLS Barbara 1,097.000000000 
+1 TAYLOR Malcolm 564.000000000 
+1 O'CONNELL Anteisha 276.000000000 
+1 FULLER Scott 240.000000000 
+1 INNES Raylene 237.000000000 
+1 BILLINGTON Greg 139.000000000 
+2 FAULLS Barbara 638.250000783 
+2 TAYLOR Malcolm 603.309480334 
+2 INNES Raylene 473.693253926 
+2 O'CONNELL Anteisha 324.509571476 
+2 FULLER Scott 303.564266072 
+2 BILLINGTON Greg 172.454876880 
+3 FAULLS Barbara 654.171977445 
+3 TAYLOR Malcolm 620.666785500 
+3 INNES Raylene 530.507420070 
+3 FULLER Scott 351.666874625 
+3 O'CONNELL Anteisha 345.040153295 
+3 BILLINGTON Greg 0.000000000 
+4 FAULLS Barbara 625.513303590 
+4 TAYLOR Malcolm 623.178501000 
+4 INNES Raylene 546.431696340 
+4 FULLER Scott 356.062376750 
+4 O'CONNELL Anteisha 348.280266290 
+4 BILLINGTON Greg 0.000000000 
+5 INNES Raylene 676.026259368 
+5 FAULLS Barbara 668.678388708 
+5 TAYLOR Malcolm 653.568111128 
+5 FULLER Scott 431.422111144 
+5 BILLINGTON Greg 0.000000000 
+5 O'CONNELL Anteisha 0.000000000 
+ 
+Calculator commentary from last iteration... 
+ 
+FAULLS, elected at iteration 1, reason: Candidate received 1097.000000000 votes and quota was 638.250000001  
+BILLINGTON, excluded at iteration 2, reason: Candidate received the lowest vote count 172.454876880, less than 
+the second lowest by more than total surplus (9.304638415) 
+O'CONNELL, excluded at iteration 4, reason: Candidate received the lowest vote count 348.280266290, less than 
+the second lowest by more than total surplus (0.646767597) 
+INNES, elected at iteration 5, reason: Candidate received 676.026259368 votes and quota was 607.423717588  
+TAYLOR, elected at iteration 5, reason: Candidate received 653.568111128 votes and quota was 607.423717588  
+FULLER, excluded at iteration 5, reason: All available seats were filled 
+ 
+ 
+Blenheim Ward 
+ 
+Result type: Progress 
+Number of vacancies: 7 
+Quota at first iteration: 894.875000001 
+ 
+CANDIDATE STATUS ITER VOTES NTV QUOTA KEEP 
+CROAD David elected 1 1,746.000000000 0.000000000 894.875000001 0.393926817 
+DAWSON Cyril elected 1 946.000000000 0.000000000 894.875000001 0.654638537 
+DAWSON Brian elected 7 892.369471827 61.138431250 887.232696094 0.676066670 
+DALLIESSI Deborah elected 14 920.881370667 222.655500086 867.043062490 0.790620898 
+SOWMAN Thelma elected 14 909.108791831 222.655500086 867.043062490 0.797216169 
+HYNDMAN John elected 14 900.102667645 222.655500086 867.043062490 0.861332200 
+STACE Benjamin elected 21 859.323660226 339.716404023 852.410449498 1.000000000 
+COOPER Tamsin excluded 21 813.289732514 339.716404023 852.410449498 0.000000000 
+BELL Cathie excluded 13 557.007051677 187.244496175 871.469437979 0.000000000 
+PAYNE Aimee excluded 11 420.074148094 140.254767400 877.343154076 0.000000000 
+WATSON Bob excluded 9 364.448915332 95.062786129 882.992151734 0.000000000 
+NYAJENA Nyara excluded 7 227.224126318 61.138431250 887.232696094 0.000000000 
+LUNDT Buks excluded 6 145.603294715 48.172482711 888.853439662 0.000000000 
+PRASAD Vish excluded 5 89.588484336 35.109568226 890.486303972 0.000000000 
+FRUEAN Ni excluded 4 44.342595200 25.333502911 891.708312137 0.000000000 
+GREENSLADE Dominique excluded 3 30.986909707 24.052134838 891.868483146 0.000000000 
+ 
+ITER CANDIDATE VOTES 
+1 CROAD David 1,746.000000000 
+1 DAWSON Cyril 946.000000000 
+1 HYNDMAN John 632.000000000 
+1 DAWSON Brian 610.000000000 
+1 SOWMAN Thelma 517.000000000 
+1 DALLIESSI Deborah 484.000000000 
+1 STACE Benjamin 389.000000000 
+1 BELL Cathie 376.000000000 
+1 COOPER Tamsin 370.000000000 
+1 PAYNE Aimee 316.000000000 
+1 WATSON Bob 309.000000000 
+1 NYAJENA Nyara 190.000000000 
+1 LUNDT Buks 125.000000000 
+1 PRASAD Vish 80.000000000 
+1 FRUEAN Ni 40.000000000 
+1 GREENSLADE Dominique 29.000000000 
+2 DAWSON Cyril 941.909932226 
+2 CROAD David 897.811068762 
+2 DAWSON Brian 854.470721401 
+2 SOWMAN Thelma 685.572070325 
+2 HYNDMAN John 675.195768302 
+2 DALLIESSI Deborah 624.226195554 
+2 STACE Benjamin 456.224946773 
+2 BELL Cathie 427.609533386 
+2 COOPER Tamsin 411.154025920 
+2 PAYNE Aimee 341.476989867 
+2 WATSON Bob 327.753716770 
+2 NYAJENA Nyara 203.697289235 
+2 LUNDT Buks 134.223979656 
+2 PRASAD Vish 85.656310790 
+2 FRUEAN Ni 43.408782755 
+2 GREENSLADE Dominique 30.731276609 
+3 CROAD David 895.313065484 
+3 DAWSON Cyril 892.910239712 
+3 DAWSON Brian 862.399001969 
+3 SOWMAN Thelma 691.397513069 
+3 HYNDMAN John 681.940700822 
+3 DALLIESSI Deborah 629.367290413 
+3 STACE Benjamin 459.698868033 
+3 BELL Cathie 429.640575182 
+3 COOPER Tamsin 413.366905964 
+3 PAYNE Aimee 343.079753874 
+3 WATSON Bob 331.625388293 
+3 NYAJENA Nyara 205.155302611 
+3 LUNDT Buks 137.350409624 
+3 PRASAD Vish 86.402364285 
+3 FRUEAN Ni 44.313576120 
+3 GREENSLADE Dominique 30.986909707 
+4 CROAD David 893.955226828 
+4 DAWSON Cyril 893.838403830 
+4 DAWSON Brian 865.552746785 
+4 SOWMAN Thelma 694.149354231 
+4 HYNDMAN John 687.823914366 
+4 DALLIESSI Deborah 632.009487507 
+4 STACE Benjamin 461.024380835 
+4 BELL Cathie 431.982895797 
+4 COOPER Tamsin 414.776285250 
+4 PAYNE Aimee 345.804603072 
+4 WATSON Bob 332.765581439 
+4 NYAJENA Nyara 206.270637423 
+4 LUNDT Buks 142.932664271 
+4 PRASAD Vish 86.437720255 
+4 FRUEAN Ni 44.342595200 
+4 GREENSLADE Dominique 0.000000000 
+5 DAWSON Cyril 896.732026504 
+5 CROAD David 892.889553370 
+5 DAWSON Brian 868.782115012 
+5 SOWMAN Thelma 697.793238158 
+5 HYNDMAN John 689.418738040 
+5 DALLIESSI Deborah 635.648394132 
+5 STACE Benjamin 465.433629888 
+5 BELL Cathie 434.349953632 
+5 COOPER Tamsin 419.341725886 
+5 PAYNE Aimee 347.147488240 
+5 WATSON Bob 332.967938778 
+5 NYAJENA Nyara 209.607223678 
+5 LUNDT Buks 144.189922120 
+5 PRASAD Vish 89.588484336 
+5 FRUEAN Ni 0.000000000 
+5 GREENSLADE Dominique 0.000000000 
+6 DAWSON Cyril 902.581905834 
+6 CROAD David 893.575473025 
+6 DAWSON Brian 874.620532206 
+6 SOWMAN Thelma 704.417750418 
+6 HYNDMAN John 699.591203829 
+6 DALLIESSI Deborah 646.078957808 
+6 STACE Benjamin 472.945962519 
+6 BELL Cathie 436.723081070 
+6 COOPER Tamsin 425.185454756 
+6 PAYNE Aimee 352.913432752 
+6 WATSON Bob 338.093540308 
+6 NYAJENA Nyara 218.496928049 
+6 LUNDT Buks 145.603294715 
+6 FRUEAN Ni 0.000000000 
+6 GREENSLADE Dominique 0.000000000 
+6 PRASAD Vish 0.000000000 
+7 DAWSON Cyril 906.994210032 
+7 CROAD David 895.263841865 
+7 DAWSON Brian 892.369471827 
+7 HYNDMAN John 735.914639841 
+7 SOWMAN Thelma 709.223196761 
+7 DALLIESSI Deborah 658.349277307 
+7 STACE Benjamin 486.533389247 
+7 BELL Cathie 443.316578898 
+7 COOPER Tamsin 433.376309694 
+7 PAYNE Aimee 360.682089343 
+7 WATSON Bob 348.614437617 
+7 NYAJENA Nyara 227.224126318 
+7 FRUEAN Ni 0.000000000 
+7 GREENSLADE Dominique 0.000000000 
+7 LUNDT Buks 0.000000000 
+7 PRASAD Vish 0.000000000 
+8 DAWSON Brian 907.462465507 
+8 DAWSON Cyril 900.114907501 
+8 CROAD David 898.131818993 
+8 HYNDMAN John 749.915537522 
+8 SOWMAN Thelma 733.567690430 
+8 DALLIESSI Deborah 686.631493894 
+8 STACE Benjamin 508.516574053 
+8 BELL Cathie 468.176808014 
+8 COOPER Tamsin 456.735389877 
+8 PAYNE Aimee 396.438148590 
+8 WATSON Bob 361.971179366 
+8 FRUEAN Ni 0.000000000 
+8 GREENSLADE Dominique 0.000000000 
+8 LUNDT Buks 0.000000000 
+8 NYAJENA Nyara 0.000000000 
+8 PRASAD Vish 0.000000000 
+9 DAWSON Brian 889.741416991 
+9 CROAD David 887.010022884 
+9 DAWSON Cyril 886.449248854 
+9 HYNDMAN John 755.264164120 
+9 SOWMAN Thelma 743.850610558 
+9 DALLIESSI Deborah 694.325694521 
+9 STACE Benjamin 513.208396915 
+9 BELL Cathie 471.250236858 
+9 COOPER Tamsin 459.846389448 
+9 PAYNE Aimee 398.542117390 
+9 WATSON Bob 364.448915332 
+9 FRUEAN Ni 0.000000000 
+9 GREENSLADE Dominique 0.000000000 
+9 LUNDT Buks 0.000000000 
+9 NYAJENA Nyara 0.000000000 
+9 PRASAD Vish 0.000000000 
+10 DAWSON Cyril 929.676608379 
+10 DAWSON Brian 912.661360319 
+10 CROAD David 898.198500176 
+10 HYNDMAN John 825.974505406 
+10 SOWMAN Thelma 773.305433636 
+10 DALLIESSI Deborah 747.271821298 
+10 STACE Benjamin 559.922630428 
+10 BELL Cathie 487.743349592 
+10 COOPER Tamsin 479.288184837 
+10 PAYNE Aimee 415.263961441 
+10 FRUEAN Ni 0.000000000 
+10 GREENSLADE Dominique 0.000000000 
+10 LUNDT Buks 0.000000000 
+10 NYAJENA Nyara 0.000000000 
+10 PRASAD Vish 0.000000000 
+10 WATSON Bob 0.000000000 
+11 DAWSON Brian 890.663872221 
+11 CROAD David 885.091812244 
+11 DAWSON Cyril 882.767662642 
+11 HYNDMAN John 839.696865252 
+11 SOWMAN Thelma 790.615726252 
+11 DALLIESSI Deborah 761.577060344 
+11 STACE Benjamin 569.433321435 
+11 BELL Cathie 493.441386055 
+11 COOPER Tamsin 485.383378061 
+11 PAYNE Aimee 420.074148094 
+11 FRUEAN Ni 0.000000000 
+11 GREENSLADE Dominique 0.000000000 
+11 LUNDT Buks 0.000000000 
+11 NYAJENA Nyara 0.000000000 
+11 PRASAD Vish 0.000000000 
+11 WATSON Bob 0.000000000 
+12 DAWSON Brian 905.990915138 
+12 DAWSON Cyril 896.598714890 
+12 CROAD David 894.943041788 
+12 HYNDMAN John 856.612151088 
+12 SOWMAN Thelma 827.293875088 
+12 DALLIESSI Deborah 810.252160793 
+12 STACE Benjamin 645.308062461 
+12 COOPER Tamsin 589.736786746 
+12 BELL Cathie 551.964035788 
+12 FRUEAN Ni 0.000000000 
+12 GREENSLADE Dominique 0.000000000 
+12 LUNDT Buks 0.000000000 
+12 NYAJENA Nyara 0.000000000 
+12 PAYNE Aimee 0.000000000 
+12 PRASAD Vish 0.000000000 
+12 WATSON Bob 0.000000000 
+13 DAWSON Brian 881.078924714 
+13 CROAD David 877.088038006 
+13 DAWSON Cyril 876.475163178 
+13 HYNDMAN John 865.733345208 
+13 SOWMAN Thelma 843.013260617 
+13 DALLIESSI Deborah 822.595667499 
+13 STACE Benjamin 653.481200310 
+13 COOPER Tamsin 595.282852616 
+13 BELL Cathie 557.007051677 
+13 FRUEAN Ni 0.000000000 
+13 GREENSLADE Dominique 0.000000000 
+13 LUNDT Buks 0.000000000 
+13 NYAJENA Nyara 0.000000000 
+13 PAYNE Aimee 0.000000000 
+13 PRASAD Vish 0.000000000 
+13 WATSON Bob 0.000000000 
+14 DAWSON Brian 949.381538710 
+14 DALLIESSI Deborah 920.881370667 
+14 CROAD David 919.662729703 
+14 SOWMAN Thelma 909.108791831 
+14 DAWSON Cyril 905.011532213 
+14 HYNDMAN John 900.102667645 
+14 STACE Benjamin 720.674585970 
+14 COOPER Tamsin 711.521283175 
+14 BELL Cathie 0.000000000 
+14 FRUEAN Ni 0.000000000 
+14 GREENSLADE Dominique 0.000000000 
+14 LUNDT Buks 0.000000000 
+14 NYAJENA Nyara 0.000000000 
+14 PAYNE Aimee 0.000000000 
+14 PRASAD Vish 0.000000000 
+14 WATSON Bob 0.000000000 
+15 SOWMAN Thelma 918.580569983 
+15 DALLIESSI Deborah 912.018163266 
+15 DAWSON Brian 905.460008036 
+15 HYNDMAN John 893.580127850 
+15 DAWSON Cyril 890.940366163 
+15 CROAD David 886.985176037 
+15 STACE Benjamin 758.655718985 
+15 COOPER Tamsin 739.775986353 
+15 BELL Cathie 0.000000000 
+15 FRUEAN Ni 0.000000000 
+15 GREENSLADE Dominique 0.000000000 
+15 LUNDT Buks 0.000000000 
+15 NYAJENA Nyara 0.000000000 
+15 PAYNE Aimee 0.000000000 
+15 PRASAD Vish 0.000000000 
+15 WATSON Bob 0.000000000 
+16 DALLIESSI Deborah 896.530338147 
+16 SOWMAN Thelma 894.444827944 
+16 DAWSON Brian 893.894724455 
+16 HYNDMAN John 882.633004661 
+16 DAWSON Cyril 881.727012520 
+16 CROAD David 879.086656961 
+16 STACE Benjamin 789.317688824 
+16 COOPER Tamsin 762.379321189 
+16 BELL Cathie 0.000000000 
+16 FRUEAN Ni 0.000000000 
+16 GREENSLADE Dominique 0.000000000 
+16 LUNDT Buks 0.000000000 
+16 NYAJENA Nyara 0.000000000 
+16 PAYNE Aimee 0.000000000 
+16 PRASAD Vish 0.000000000 
+16 WATSON Bob 0.000000000 
+17 SOWMAN Thelma 883.640948196 
+17 DALLIESSI Deborah 883.355948588 
+17 DAWSON Brian 881.449551463 
+17 HYNDMAN John 874.331136628 
+17 DAWSON Cyril 873.484301594 
+17 CROAD David 871.328488308 
+17 STACE Benjamin 812.736046269 
+17 COOPER Tamsin 779.548865017 
+17 BELL Cathie 0.000000000 
+17 FRUEAN Ni 0.000000000 
+17 GREENSLADE Dominique 0.000000000 
+17 LUNDT Buks 0.000000000 
+17 NYAJENA Nyara 0.000000000 
+17 PAYNE Aimee 0.000000000 
+17 PRASAD Vish 0.000000000 
+17 WATSON Bob 0.000000000 
+18 DALLIESSI Deborah 874.380840586 
+18 SOWMAN Thelma 874.086229990 
+18 DAWSON Brian 872.928525377 
+18 HYNDMAN John 867.826185998 
+18 DAWSON Cyril 867.208047536 
+18 CROAD David 865.662649118 
+18 STACE Benjamin 830.279245310 
+18 COOPER Tamsin 792.300074924 
+18 BELL Cathie 0.000000000 
+18 FRUEAN Ni 0.000000000 
+18 GREENSLADE Dominique 0.000000000 
+18 LUNDT Buks 0.000000000 
+18 NYAJENA Nyara 0.000000000 
+18 PAYNE Aimee 0.000000000 
+18 PRASAD Vish 0.000000000 
+18 WATSON Bob 0.000000000 
+19 DALLIESSI Deborah 867.569951990 
+19 SOWMAN Thelma 867.453465214 
+19 DAWSON Brian 866.555718446 
+19 HYNDMAN John 863.013927269 
+19 DAWSON Cyril 862.563784294 
+19 CROAD David 861.427539358 
+19 STACE Benjamin 843.187621335 
+19 COOPER Tamsin 801.650036490 
+19 BELL Cathie 0.000000000 
+19 FRUEAN Ni 0.000000000 
+19 GREENSLADE Dominique 0.000000000 
+19 LUNDT Buks 0.000000000 
+19 NYAJENA Nyara 0.000000000 
+19 PAYNE Aimee 0.000000000 
+19 PRASAD Vish 0.000000000 
+19 WATSON Bob 0.000000000 
+20 DALLIESSI Deborah 862.697119879 
+20 SOWMAN Thelma 862.582433931 
+20 DAWSON Brian 861.966872641 
+20 HYNDMAN John 859.481985879 
+20 DAWSON Cyril 859.154588544 
+20 CROAD David 858.339590211 
+20 STACE Benjamin 852.568110107 
+20 COOPER Tamsin 808.422310620 
+20 BELL Cathie 0.000000000 
+20 FRUEAN Ni 0.000000000 
+20 GREENSLADE Dominique 0.000000000 
+20 LUNDT Buks 0.000000000 
+20 NYAJENA Nyara 0.000000000 
+20 PAYNE Aimee 0.000000000 
+20 PRASAD Vish 0.000000000 
+20 WATSON Bob 0.000000000 
+21 STACE Benjamin 859.323660226 
+21 DALLIESSI Deborah 859.182845239 
+21 SOWMAN Thelma 859.103344321 
+21 DAWSON Brian 858.665893702 
+21 HYNDMAN John 856.923825114 
+21 DAWSON Cyril 856.689051869 
+21 CROAD David 856.105242992 
+21 COOPER Tamsin 813.289732514 
+21 BELL Cathie 0.000000000 
+21 FRUEAN Ni 0.000000000 
+21 GREENSLADE Dominique 0.000000000 
+21 LUNDT Buks 0.000000000 
+21 NYAJENA Nyara 0.000000000 
+21 PAYNE Aimee 0.000000000 
+21 PRASAD Vish 0.000000000 
+21 WATSON Bob 0.000000000 
+ 
+Calculator commentary from last iteration... 
+ 
+CROAD, elected at iteration 1, reason: Candidate received 1746.000000000 votes and quota was 894.875000001  
+DAWSON, elected at iteration 1, reason: Candidate received 946.000000000 votes and quota was 894.875000001  
+GREENSLADE, excluded at iteration 3, reason: Candidate received the lowest vote count 30.986909707, less than 
+the second lowest by more than total surplus (4.486338904) 
+FRUEAN, excluded at iteration 4, reason: Candidate received the lowest vote count 44.342595200, less than the 
+second lowest by more than total surplus (4.377006384) 
+PRASAD, excluded at iteration 5, reason: Candidate received the lowest vote count 89.588484336, less than the 
+second lowest by more than total surplus (8.648971930) 
+LUNDT, excluded at iteration 6, reason: Candidate received the lowest vote count 145.603294715, less than the 
+second lowest by more than total surplus (18.450499535) 
+DAWSON, elected at iteration 7, reason: Candidate received 892.369471827 votes and quota was 887.232696094  
+NYAJENA, excluded at iteration 7, reason: Candidate received the lowest vote count 227.224126318, less than the 
+second lowest by more than total surplus (32.929435442) 
+WATSON, excluded at iteration 9, reason: Candidate received the lowest vote count 364.448915332, less than the 
+second lowest by more than total surplus (14.224233527) 
+PAYNE, excluded at iteration 11, reason: Candidate received the lowest vote count 420.074148094, less than the 
+second lowest by more than total surplus (26.493884879) 
+BELL, excluded at iteration 13, reason: Candidate received the lowest vote count 557.007051677, less than the 
+second lowest by more than total surplus (20.233811961) 
+DALLIESSI, elected at iteration 14, reason: Candidate received 920.881370667 votes and quota was 
+867.043062490 
+SOWMAN, elected at iteration 14, reason: Candidate received 909.108791831 votes and quota was 
+867.043062490 
+HYNDMAN, elected at iteration 14, reason: Candidate received 900.102667645 votes and quota was 
+867.043062490 
+STACE, elected at iteration 21, reason: Candidate received 859.323660226 votes and quota was 852.410449498  
+COOPER, excluded at iteration 21, reason: All available seats were filled  
+ 
+ 
